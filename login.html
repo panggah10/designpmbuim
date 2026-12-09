@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk Portal Pendaftar — PMB Universitas Islam Mulia Yogyakarta</title>
+    <meta name="theme-color" content="#006064">
+    <link rel="icon" href="img/logo-uim.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/tailwind-config.js"></script>
+    <script src="assets/layout.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/pmb.css">
+
+</head>
+
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+    <div class="min-h-screen lg:grid lg:grid-cols-2">
+
+        <!-- Sisi visual (desktop) -->
+        <aside
+            class="on-dark relative hidden lg:flex flex-col justify-between overflow-hidden bg-[#00363A] text-white p-gutter-xl">
+            <img src="img/slide-2.webp" alt="" class="absolute inset-0 w-full h-full object-cover"
+                onerror="this.style.display='none'">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#00363A] via-[#00363A]/70 to-[#00363A]/65"
+                aria-hidden="true"></div>
+            <a href="index.html" class="relative z-10 inline-flex items-center gap-gutter-sm self-start">
+                <span class="w-11 h-11 rounded-full bg-white flex items-center justify-center"><img
+                        src="img/logo-uim.png" alt="" class="h-8 w-auto"></span>
+                <span class="font-headline text-title-lg">PMB UIM Yogyakarta</span>
+            </a>
+            <div class="relative z-10 max-w-md">
+                <h2 class="font-headline text-headline-lg text-balance">Pantau seluruh proses seleksi di satu tempat
+                </h2>
+                <ul class="mt-gutter-lg space-y-gutter-sm font-body text-body-lg text-white/90">
+                    <li class="flex items-center gap-gutter-sm"><span
+                            class="material-symbols-outlined text-light-secondary-container"
+                            aria-hidden="true">check_circle</span>Status verifikasi berkas</li>
+                    <li class="flex items-center gap-gutter-sm"><span
+                            class="material-symbols-outlined text-light-secondary-container"
+                            aria-hidden="true">check_circle</span>Jadwal &amp; kartu peserta tes</li>
+                    <li class="flex items-center gap-gutter-sm"><span
+                            class="material-symbols-outlined text-light-secondary-container"
+                            aria-hidden="true">check_circle</span>Pengumuman hasil &amp; daftar ulang</li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Sisi formulir -->
+        <div class="flex flex-col min-h-screen">
+            <div class="lg:hidden">
+                <pmb-header mode="auth-mobile"></pmb-header>
+            </div>
+
+            <main class="flex-1 flex items-center justify-center px-gutter-md sm:px-gutter-lg py-10">
+                <div class="w-full max-w-md">
+
+                    <!-- Panel masuk -->
+                    <section id="panel-masuk" aria-labelledby="judul-masuk">
+                        <h1 id="judul-masuk" tabindex="-1"
+                            class="font-headline text-headline-md lg:text-headline-lg text-light-on-surface focus:outline-none">
+                            Masuk ke Portal Pendaftar</h1>
+                        <p class="mt-1 font-body text-body-md text-light-on-surface-variant">Gunakan email dan password
+                            yang Anda buat saat mendaftar.</p>
+
+                        <div id="alert-masuk" hidden role="alert"
+                            class="mt-gutter-lg rounded-md border border-light-error bg-light-error-container/40 px-gutter-md py-3 flex items-start gap-2 font-body text-body-md text-light-on-error-container">
+                            <span class="material-symbols-outlined shrink-0" aria-hidden="true">error</span><span
+                                data-msg></span>
+                        </div>
+
+                        <form id="form-masuk" novalidate class="mt-gutter-lg flex flex-col gap-gutter-lg">
+                            <div data-field>
+                                <label for="email"
+                                    class="block font-label text-label-lg text-light-on-surface mb-1.5">Email</label>
+                                <input id="email" name="email" type="email" class="pmb-input" autocomplete="username"
+                                    required placeholder="nama@gmail.com" aria-describedby="err-email">
+                                <p id="err-email" data-error
+                                    class="hidden mt-1.5 font-body text-body-sm text-light-error"></p>
+                            </div>
+                            <div data-field>
+                                <div class="flex items-center justify-between gap-gutter-sm mb-1.5">
+                                    <label for="password"
+                                        class="font-label text-label-lg text-light-on-surface">Password</label>
+                                    <button type="button" id="btn-lupa"
+                                        class="font-label text-label-md text-light-primary hover:underline underline-offset-4">Lupa
+                                        password?</button>
+                                </div>
+                                <div class="relative">
+                                    <input id="password" name="password" type="password" class="pmb-input pr-12"
+                                        autocomplete="current-password" required aria-describedby="err-password">
+                                    <button type="button" data-toggle-password="password"
+                                        aria-label="Tampilkan password" aria-pressed="false"
+                                        class="absolute inset-y-0 right-0 w-12 inline-flex items-center justify-center rounded-r-md text-light-on-surface-variant hover:text-light-primary"><span
+                                            class="material-symbols-outlined"
+                                            aria-hidden="true">visibility</span></button>
+                                </div>
+                                <p id="err-password" data-error
+                                    class="hidden mt-1.5 font-body text-body-sm text-light-error"></p>
+                            </div>
+                            <label for="ingat"
+                                class="flex items-center gap-gutter-sm cursor-pointer font-body text-body-md text-light-on-surface">
+                                <input type="checkbox" id="ingat" name="ingat">Ingat email saya di perangkat ini
+                            </label>
+                            <button type="submit" id="btn-masuk"
+                                class="inline-flex items-center justify-center gap-gutter-xs w-full px-gutter-xl py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container disabled:opacity-60 transition-colors">
+                                <span data-label>Masuk</span><span class="material-symbols-outlined text-title-md"
+                                    aria-hidden="true">login</span>
+                            </button>
+                        </form>
+
+                        <div
+                            class="mt-gutter-xl pt-gutter-lg border-t border-light-outline-variant text-center font-body text-body-md text-light-on-surface-variant">
+                            Belum punya akun? <a href="register.html"
+                                class="font-label text-label-lg text-light-primary hover:underline underline-offset-4">Daftar
+                                sekarang</a>
+                        </div>
+                    </section>
+
+                    <!-- Panel lupa password -->
+                    <section id="panel-lupa" hidden aria-labelledby="judul-lupa">
+                        <button type="button" id="btn-kembali"
+                            class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline underline-offset-4">
+                            <span class="material-symbols-outlined text-title-md"
+                                aria-hidden="true">arrow_back</span>Kembali ke halaman masuk
+                        </button>
+                        <h1 id="judul-lupa" tabindex="-1"
+                            class="mt-gutter-lg font-headline text-headline-md lg:text-headline-lg text-light-on-surface focus:outline-none">
+                            Atur ulang password</h1>
+                        <p class="mt-1 font-body text-body-md text-light-on-surface-variant">Masukkan email yang Anda
+                            pakai saat mendaftar. Kami kirimkan tautan untuk membuat password baru.</p>
+
+                        <form id="form-lupa" novalidate class="mt-gutter-lg flex flex-col gap-gutter-lg">
+                            <div data-field>
+                                <label for="email-lupa"
+                                    class="block font-label text-label-lg text-light-on-surface mb-1.5">Email</label>
+                                <input id="email-lupa" name="email" type="email" class="pmb-input"
+                                    autocomplete="username" required placeholder="nama@gmail.com"
+                                    aria-describedby="err-email-lupa">
+                                <p id="err-email-lupa" data-error
+                                    class="hidden mt-1.5 font-body text-body-sm text-light-error"></p>
+                            </div>
+                            <button type="submit"
+                                class="inline-flex items-center justify-center gap-gutter-xs w-full px-gutter-xl py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+                                Kirim tautan reset<span class="material-symbols-outlined text-title-md"
+                                    aria-hidden="true">send</span>
+                            </button>
+                        </form>
+
+                        <div id="lupa-sukses" hidden role="status"
+                            class="mt-gutter-lg rounded-md border border-success/30 bg-success-container px-gutter-md py-3 flex items-start gap-2 font-body text-body-md text-on-success-container">
+                            <span class="material-symbols-outlined shrink-0" aria-hidden="true">mark_email_read</span>
+                            <span>Jika <strong data-email></strong> terdaftar, tautan reset sudah dikirim ke email
+                                tersebut dan ke WhatsApp Anda. Periksa juga folder spam.</span>
+                        </div>
+                    </section>
+                </div>
+            </main>
+
+            <pmb-footer mode="auth"></pmb-footer>
+        </div>
+    </div>
+
+    <script>
+        // PROTOTIPE: login disimulasikan di browser. Saat implementasi, kirim ke server (HTTPS) dan
+        // tampilkan pesan umum "Email atau password salah" tanpa menyebut mana yang keliru.
+        (function () {
+            'use strict';
+            var store = {
+                get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+                set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } },
+                del: function (k) { try { localStorage.removeItem(k); } catch (e) { } }
+            };
+            var $ = function (s, r) { return (r || document).querySelector(s); };
+            var $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+            var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+            function setError(el, msg) {
+                var err = $('[data-error]', el.closest('[data-field]'));
+                err.textContent = msg; err.classList.toggle('hidden', !msg);
+                if (msg) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid');
+            }
+            function emailMsg(v) { return !v ? 'Email wajib diisi.' : (EMAIL_RE.test(v) ? '' : 'Format email belum benar, contoh: nama@gmail.com.'); }
+
+            // Tampil/sembunyikan password
+            $$('[data-toggle-password]').forEach(function (btn) {
+                var inp = $('#' + btn.dataset.togglePassword);
+                btn.addEventListener('click', function () {
+                    var show = inp.type === 'password'; inp.type = show ? 'text' : 'password';
+                    btn.setAttribute('aria-pressed', String(show));
+                    btn.setAttribute('aria-label', show ? 'Sembunyikan password' : 'Tampilkan password');
+                    $('span', btn).textContent = show ? 'visibility_off' : 'visibility';
+                });
+            });
+
+            var email = $('#email'), pass = $('#password'), alertBox = $('#alert-masuk');
+            var remembered = store.get('pmbUim.rememberEmail');
+            if (remembered) { email.value = remembered; $('#ingat').checked = true; }
+            [email, pass].forEach(function (el) { el.addEventListener('input', function () { if (el.getAttribute('aria-invalid')) setError(el, el === email ? emailMsg(el.value.trim()) : (el.value ? '' : 'Password wajib diisi.')); alertBox.hidden = true; }); });
+
+            $('#form-masuk').addEventListener('submit', function (e) {
+                e.preventDefault();
+                var em = email.value.trim(), m1 = emailMsg(em), m2 = pass.value ? '' : 'Password wajib diisi.';
+                setError(email, m1); setError(pass, m2);
+                if (m1 || m2) { (m1 ? email : pass).focus(); return; }
+                var btn = $('#btn-masuk'); btn.disabled = true; $('[data-label]', btn).textContent = 'Memeriksa…';
+                setTimeout(function () {
+                    var p = store.get('pmbUim.pendaftar');
+                    if (p && p.email && p.email.toLowerCase() !== em.toLowerCase()) {
+                        btn.disabled = false; $('[data-label]', btn).textContent = 'Masuk';
+                        $('[data-msg]', alertBox).textContent = 'Email atau password tidak cocok. Periksa kembali, atau gunakan "Lupa password?".';
+                        alertBox.hidden = false; pass.value = ''; pass.focus(); return;
+                    }
+                    if ($('#ingat').checked) store.set('pmbUim.rememberEmail', em); else store.del('pmbUim.rememberEmail');
+                    store.set('pmbUim.session', { email: em, nama: p ? p.nama : '' });
+                    window.location.href = 'dashboard.html';
+                }, 900);
+            });
+
+            // Lupa password
+            var panelMasuk = $('#panel-masuk'), panelLupa = $('#panel-lupa');
+            $('#btn-lupa').addEventListener('click', function () {
+                panelMasuk.hidden = true; panelLupa.hidden = false; $('#lupa-sukses').hidden = true; $('#form-lupa').hidden = false;
+                $('#email-lupa').value = email.value; $('#judul-lupa').focus();
+            });
+            $('#btn-kembali').addEventListener('click', function () { panelLupa.hidden = true; panelMasuk.hidden = false; $('#judul-masuk').focus(); });
+            $('#form-lupa').addEventListener('submit', function (e) {
+                e.preventDefault();
+                var el = $('#email-lupa'), v = el.value.trim(), m = emailMsg(v); setError(el, m);
+                if (m) { el.focus(); return; }
+                $('[data-email]', $('#lupa-sukses')).textContent = v;
+                $('#form-lupa').hidden = true; $('#lupa-sukses').hidden = false;
+            });
+        })();
+    </script>
+</body>
+
+</html>

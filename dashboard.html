@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Pendaftar — PMB Universitas Islam Mulia Yogyakarta</title>
+    <meta name="theme-color" content="#006064">
+    <link rel="icon" href="img/logo-uim.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/tailwind-config.js"></script>
+    <script src="assets/layout.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+    <link rel="stylesheet" href="assets/pmb.css">
+
+</head>
+
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+    <a href="#konten" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:px-gutter-md focus:py-2 focus:rounded-md focus:bg-light-primary focus:text-light-on-primary font-label text-label-lg">Lewati ke konten utama</a>
+
+    <div class="min-h-screen flex flex-col">
+        <pmb-header mode="dashboard"></pmb-header>
+
+        <div id="banner-pratinjau" hidden class="bg-warning-container border-b border-warning/20 text-on-warning-container px-gutter-md py-2 text-center font-body text-body-sm">
+            Mode pratinjau dengan data contoh. <a href="register.html" class="font-label underline underline-offset-2">Daftar</a> atau
+            <a href="login.html" class="font-label underline underline-offset-2">masuk</a> untuk melihat data Anda sendiri.
+        </div>
+
+        <main id="konten" tabindex="-1" class="flex-1 px-gutter-md sm:px-gutter-lg py-gutter-lg lg:py-gutter-xl focus:outline-none">
+            <div class="max-w-6xl mx-auto flex flex-col gap-gutter-lg">
+
+                <!-- Welcome Identity Banner (Teal + Pola Islami + Aksen Mustard) -->
+                <section class="on-dark relative overflow-hidden rounded-lg bg-[#00363A] text-white p-gutter-lg sm:p-gutter-xl shadow-sm" aria-label="Ringkasan akun pendaftar">
+                    <svg class="absolute inset-0 w-full h-full opacity-10 pointer-events-none text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <pattern id="islamic-geo-dashboard" width="72" height="72" patternUnits="userSpaceOnUse">
+                                <path d="M36 4 L45 27 L68 36 L45 45 L36 68 L27 45 L4 36 L27 27 Z" fill="none" stroke="currentColor" stroke-width="1"></path>
+                                <rect x="18" y="18" width="36" height="36" fill="none" stroke="currentColor" stroke-width="0.75" transform="rotate(45 36 36)"></rect>
+                                <circle cx="36" cy="36" r="7" fill="none" stroke="currentColor" stroke-width="0.75"></circle>
+                            </pattern>
+                        </defs>
+                        <rect width="100%" height="100%" fill="url(#islamic-geo-dashboard)"></rect>
+                    </svg>
+                    <div class="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-lg">
+                        <div class="flex flex-col gap-gutter-xs min-w-0">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container text-dark-on-secondary font-label text-label-sm self-start">
+                                <span class="w-1.5 h-1.5 rounded-full bg-[#00363A]" aria-hidden="true"></span>Portal Pendaftar • Gelombang 2
+                            </span>
+                            <h1 class="mt-1 font-headline text-headline-md lg:text-headline-lg text-white">Selamat datang, <span data-out="nama-depan"></span></h1>
+                            <div class="flex flex-wrap items-center gap-gutter-sm font-body text-body-md text-light-on-primary-container">
+                                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-white/10 border border-white/15 font-mono text-body-sm text-white tabular-nums" data-out="nomor"></span>
+                                <span aria-hidden="true">•</span>
+                                <span class="font-label text-white" data-out="prodi"></span>
+                            </div>
+                        </div>
+                        <div class="rounded-md bg-white/10 border border-white/20 px-gutter-md py-3 min-w-[220px] shrink-0">
+                            <div class="flex items-center justify-between gap-gutter-sm font-label text-label-sm">
+                                <span class="text-white/80 uppercase tracking-wide">Progres Seleksi</span>
+                                <span class="text-light-secondary-container tabular-nums" data-banner-step>Tahap 2 dari 5</span>
+                            </div>
+                            <div class="mt-2 h-2 rounded-full bg-white/20 overflow-hidden" aria-hidden="true">
+                                <div data-banner-bar class="h-full rounded-full bg-light-secondary-container transition-all duration-surface-enter" style="width:40%"></div>
+                            </div>
+                            <p class="mt-1.5 font-body text-body-sm text-light-on-primary-container truncate" data-banner-stage>Verifikasi berkas</p>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-start">
+                    <div class="lg:col-span-2 flex flex-col gap-gutter-lg">
+
+                        <!-- Status utama -->
+                        <section id="status-card" aria-labelledby="status-judul" aria-live="polite" class="rounded-lg p-gutter-lg sm:p-gutter-xl border">
+                            <div class="flex flex-col sm:flex-row sm:items-start gap-gutter-md">
+                                <span data-status-icon-wrap class="w-12 h-12 shrink-0 rounded-full flex items-center justify-center">
+                                    <span data-status-icon class="material-symbols-outlined text-headline-sm" aria-hidden="true"></span>
+                                </span>
+                                <div class="flex-1 min-w-0">
+                                    <span data-status-step class="inline-flex items-center px-2.5 py-0.5 rounded-full font-label text-label-sm uppercase tracking-wide mb-2"></span>
+                                    <h2 id="status-judul" data-status-title class="font-headline text-headline-sm sm:text-headline-md text-balance"></h2>
+                                    <p data-status-desc class="mt-1.5 font-body text-body-lg opacity-90 text-pretty"></p>
+                                    <div data-status-actions class="mt-gutter-lg flex flex-col sm:flex-row flex-wrap gap-gutter-sm empty:hidden"></div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Tahapan -->
+                        <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md sm:p-gutter-lg shadow-sm"><h2 class="flex items-center gap-gutter-sm font-title text-title-lg text-light-on-surface mb-gutter-md"><span class="w-8 h-8 rounded-md bg-light-surface-container text-light-primary inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">route</span></span>Tahapan seleksi</h2><ol id="tahapan" class="flex flex-col"></ol></section>
+
+                        <!-- Dokumen -->
+                        <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md sm:p-gutter-lg shadow-sm"><h2 class="flex items-center gap-gutter-sm font-title text-title-lg text-light-on-surface mb-gutter-md"><span class="w-8 h-8 rounded-md bg-light-surface-container text-light-primary inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_open</span></span>Dokumen pendaftaran</h2><ul id="dokumen" class="divide-y divide-light-outline-variant -my-2"></ul><input type="file" id="reupload" accept="application/pdf" class="sr-only" aria-label="Unggah ulang KTP/KK (PDF, maks. 5 MB)"></section>
+                    </div>
+
+                    <div class="flex flex-col gap-gutter-lg">
+                        <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md sm:p-gutter-lg shadow-sm"><h2 class="flex items-center gap-gutter-sm font-title text-title-lg text-light-on-surface mb-gutter-md"><span class="w-8 h-8 rounded-md bg-light-surface-container text-light-primary inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">assignment</span></span>Ringkasan pendaftaran</h2><dl class="grid grid-cols-[auto_1fr] gap-x-gutter-md gap-y-2.5 font-body text-body-md" data-dl="ringkasan"></dl></section>
+                        <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md sm:p-gutter-lg shadow-sm"><h2 class="flex items-center gap-gutter-sm font-title text-title-lg text-light-on-surface mb-gutter-md"><span class="w-8 h-8 rounded-md bg-light-surface-container text-light-primary inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">badge</span></span>Data diri</h2><dl class="grid grid-cols-[auto_1fr] gap-x-gutter-md gap-y-2.5 font-body text-body-md" data-dl="data"></dl><p class="mt-gutter-md font-body text-body-sm text-light-on-surface-variant">Ada data yang keliru? Perubahan dilakukan lewat admisi agar tercatat resmi.</p></section>
+                        <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md sm:p-gutter-lg shadow-sm"><h2 class="flex items-center gap-gutter-sm font-title text-title-lg text-light-on-surface mb-gutter-md"><span class="w-8 h-8 rounded-md bg-light-secondary-container text-dark-on-secondary inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">campaign</span></span>Pengumuman</h2><ul class="flex flex-col gap-gutter-md">
+                                <li class="flex gap-gutter-sm"><span class="mt-1.5 w-2 h-2 shrink-0 rounded-full bg-light-primary" aria-hidden="true"></span><span><span class="block font-label text-label-lg text-light-on-surface">Panduan teknis tes CBT online</span><span class="block font-body text-body-sm text-light-on-surface-variant">[TANGGAL] • Siapkan HP/laptop dan koneksi internet stabil.</span></span></li>
+                                <li class="flex gap-gutter-sm"><span class="mt-1.5 w-2 h-2 shrink-0 rounded-full bg-brand-mustard" aria-hidden="true"></span><span><span class="block font-label text-label-lg text-light-on-surface">Gelombang 2 ditutup [TANGGAL]</span><span class="block font-body text-body-sm text-light-on-surface-variant">[TANGGAL] • Ajak teman yang belum mendaftar.</span></span></li>
+                                <li class="flex gap-gutter-sm"><span class="mt-1.5 w-2 h-2 shrink-0 rounded-full bg-light-outline-variant" aria-hidden="true"></span><span><span class="block font-label text-label-lg text-light-on-surface">Info asrama mahasiswa baru</span><span class="block font-body text-body-sm text-light-on-surface-variant">[TANGGAL] • Kuota terbatas, daftar setelah dinyatakan diterima.</span></span></li>
+                            </ul></section>
+                        <section class="on-dark rounded-lg bg-[#00363A] text-white border-t-4 border-t-light-secondary-container p-gutter-md sm:p-gutter-lg shadow-sm">
+                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-secondary-container text-dark-on-secondary font-label text-label-sm mb-2">Layanan Admisi</span>
+                            <h2 class="font-title text-title-lg text-white">Butuh bantuan?</h2>
+                            <p class="mt-1 font-body text-body-md text-light-on-primary-container">Admisi siap membantu Senin–Jumat, 08.00–16.00 WIB.</p>
+                            <a href="https://wa.me/62XXXXXXXXXX" target="_blank" rel="noopener" class="mt-gutter-md inline-flex items-center justify-center gap-gutter-xs w-full px-gutter-lg py-3 rounded-full bg-[#25D366] text-[#052E16] font-label text-label-lg hover:bg-[#1FBF5B] transition-colors">
+                                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>Chat admisi di WhatsApp
+                            </a>
+                        </section>
+                    </div>
+                </div>
+
+                <!-- Khusus prototipe: pratinjau setiap status -->
+                <div class="rounded-md border-2 border-dashed border-light-outline-variant bg-light-surface-container-low/50 px-gutter-md py-3 flex flex-col sm:flex-row sm:items-center gap-gutter-sm">
+                    <label for="demo-status" class="font-label text-label-lg text-light-on-surface-variant">Pratinjau status <span class="font-body text-body-sm">(khusus prototipe, hapus saat implementasi)</span></label>
+                    <select id="demo-status" class="pmb-input sm:max-w-xs">
+                        <option value="verifikasi">1. Menunggu verifikasi berkas</option>
+                        <option value="revisi">1b. Berkas perlu diperbaiki</option>
+                        <option value="tes">2. Siap tes &amp; wawancara</option>
+                        <option value="pengumuman">3. Menunggu pengumuman</option>
+                        <option value="diterima">4. Diterima, daftar ulang</option>
+                    </select>
+                </div>
+            </div>
+        </main>
+
+        <pmb-footer mode="portal"></pmb-footer>
+    </div>
+
+    <div id="toast" role="status" aria-live="polite" class="fixed left-1/2 -translate-x-1/2 bottom-6 z-50 w-[calc(100%-2rem)] max-w-md rounded-md bg-light-inverse-surface text-light-inverse-on-surface px-gutter-md py-3 font-body text-body-md shadow-lg transition-all duration-surface-enter opacity-0 translate-y-4 pointer-events-none"></div>
+
+    <!-- Kartu peserta untuk dicetak / disimpan sebagai PDF -->
+    <div id="kartu-cetak">
+        <div style="border:2px solid #006064;border-radius:12px;padding:20px;font-family:'Plus Jakarta Sans',sans-serif;color:#151D1E;">
+            <div style="display:flex;align-items:center;gap:12px;border-bottom:1px solid #BDC9C9;padding-bottom:12px;margin-bottom:16px;">
+                <img src="img/logo-uim.png" alt="" style="height:48px">
+                <div><div style="font-weight:700;font-size:18px;color:#006064;">KARTU PESERTA SELEKSI</div>
+                    <div style="font-size:13px;">Penerimaan Mahasiswa Baru Universitas Islam Mulia Yogyakarta</div></div>
+            </div>
+            <div style="display:flex;gap:20px;">
+                <div style="width:90px;height:120px;border:1px dashed #6E797A;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6E797A;text-align:center;">Pas foto<br>3×4</div>
+                <table style="font-size:14px;border-collapse:collapse;" data-kartu></table>
+            </div>
+            <p style="margin-top:16px;font-size:12px;color:#3E4949;">Tes &amp; wawancara online pukul 09.00–15.00 WIB. Tautan dikirim lewat WhatsApp sehari sebelumnya. Siapkan kartu ini dan KTP/KK asli saat wawancara.</p>
+        </div>
+    </div>
+
+    <script>
+        // PROTOTIPE: data dan status diambil dari penyimpanan browser (hasil register.html) atau data contoh.
+        // Saat implementasi, ambil dari API server setelah sesi login diverifikasi.
+        (function () {
+            'use strict';
+            var store = {
+                get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+                set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } },
+                del: function (k) { try { localStorage.removeItem(k); } catch (e) { } }
+            };
+            var $ = function (s, r) { return (r || document).querySelector(s); };
+            var $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+            var fmtLong = new Intl.DateTimeFormat('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+            var fmtShort = new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+            function parseIso(iso) { var p = iso.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
+            function nextWorkday(n) { var d = new Date(); d.setHours(0, 0, 0, 0); while (n > 0) { d.setDate(d.getDate() + 1); if (d.getDay() % 6) n--; } return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+
+            var session = store.get('pmbUim.session');
+            var data = store.get('pmbUim.pendaftar');
+            if (!data) {
+                data = { nomor: 'PMB-2027-04821', nama: 'Aisyah Rahmawati', email: 'aisyah.contoh@gmail.com', wa: '+6281234567890',
+                    nik: '3402015506090001', prodi: 'S1 Informatika', jalur: 'Jalur Reguler', tanggalTes: nextWorkday(5),
+                    dikirim: new Date(Date.now() - 86400000).toISOString() };
+            }
+            if (!session) $('#banner-pratinjau').hidden = false;
+
+            var tglTes = data.tanggalTes ? fmtLong.format(parseIso(data.tanggalTes)) : '[TANGGAL]';
+            var tglKirim = fmtShort.format(new Date(data.dikirim));
+            function maskNik(n) { return n && n.length >= 8 ? n.slice(0, 4) + '••••••••' + n.slice(-4) : '—'; }
+            function maskWa(w) { return w && w.length > 7 ? w.slice(0, 6) + '••••' + w.slice(-4) : (w || '—'); }
+            var namaDepan = (data.nama || 'Calon Mahasiswa').split(' ')[0];
+            var initials = (data.nama || 'Calon Mahasiswa').split(' ').filter(Boolean).slice(0, 2).map(function (s) { return s[0].toUpperCase(); }).join('');
+
+            function out(key, val) { $$('[data-out="' + key + '"]').forEach(function (e) { e.textContent = val; }); }
+            out('nama', data.nama); out('nama-depan', namaDepan); out('nomor', data.nomor); out('prodi', data.prodi);
+            $('[data-initials]').textContent = initials;
+
+            function fillDl(key, rows) {
+                var dl = $('[data-dl="' + key + '"]'); dl.innerHTML = '';
+                rows.forEach(function (r) {
+                    var dt = document.createElement('dt'); dt.className = 'text-light-on-surface-variant'; dt.textContent = r[0];
+                    var dd = document.createElement('dd'); dd.className = 'text-light-on-surface font-medium text-right break-words'; dd.textContent = r[1];
+                    dl.appendChild(dt); dl.appendChild(dd);
+                });
+            }
+            fillDl('ringkasan', [['No. pendaftaran', data.nomor], ['Program studi', data.prodi], ['Jalur', data.jalur], ['Jadwal tes', tglTes], ['Terdaftar', tglKirim]]);
+            fillDl('data', [['Nama', data.nama], ['Email', data.email], ['WhatsApp', maskWa(data.wa)], ['NIK', maskNik(data.nik)]]);
+
+            /* ---------- Status ---------- */
+            var STEPS = ['Pendaftaran terkirim', 'Verifikasi berkas', 'Tes & wawancara', 'Pengumuman', 'Daftar ulang'];
+            var TONE = {
+                info: { card: 'bg-light-surface-container-lowest border-light-outline-variant border-l-4 border-l-light-primary text-light-on-surface shadow-sm', icon: 'bg-light-primary text-light-on-primary ring-4 ring-light-secondary-container/40', step: 'bg-light-secondary-container text-dark-on-secondary', btn: 'bg-light-primary text-light-on-primary hover:bg-light-primary-container', btn2: 'border border-light-outline-variant text-light-primary hover:bg-light-surface-container-low' },
+                warning: { card: 'bg-warning-container border-warning/30 text-on-warning-container shadow-sm', icon: 'bg-white/70 text-warning', step: 'bg-warning text-on-warning', btn: 'bg-warning text-on-warning hover:opacity-90', btn2: 'border border-warning/40 text-on-warning-container hover:bg-white/50' },
+                primary: { card: 'on-dark bg-light-primary border-light-primary text-light-on-primary shadow-sm', icon: 'bg-light-secondary-container text-dark-on-secondary', step: 'bg-light-secondary-container text-dark-on-secondary', btn: 'bg-light-secondary-container text-dark-on-secondary hover:bg-brand-mustard', btn2: 'border border-white/40 text-white hover:bg-white/10' },
+                success: { card: 'bg-success-container border-success/30 text-on-success-container shadow-sm', icon: 'bg-white/70 text-success', step: 'bg-success text-on-success', btn: 'bg-success text-on-success hover:opacity-90', btn2: 'border border-success/40 text-on-success-container hover:bg-white/50' }
+            };
+            var STATES = {
+                verifikasi: { step: 1, tone: 'info', icon: 'hourglass_top', title: 'Berkas Anda sedang diverifikasi',
+                    desc: 'Panitia memeriksa data dan dokumen Anda, biasanya selesai dalam 1×24 jam kerja. Kabar dikirim lewat WhatsApp.', actions: [] },
+                revisi: { step: 1, tone: 'warning', icon: 'report', attention: true, title: 'Ada berkas yang perlu diperbaiki',
+                    desc: 'Scan KTP/KK kurang jelas sehingga tidak terbaca. Unggah ulang paling lambat 2 hari sebelum jadwal tes.',
+                    actions: [{ label: 'Unggah ulang KTP/KK', icon: 'upload_file', act: 'reupload', primary: true }] },
+                tes: { step: 2, tone: 'primary', icon: 'event_available', title: 'Berkas lolos. Siap tes & wawancara!',
+                    desc: tglTes + ', pukul 09.00–15.00 WIB, secara online. Tautan tes dikirim ke WhatsApp ' + maskWa(data.wa) + ' sehari sebelumnya.',
+                    actions: [{ label: 'Unduh Kartu Peserta', icon: 'download', act: 'print', primary: true }, { label: 'Persiapan tes', icon: 'menu_book', act: 'faq' }] },
+                pengumuman: { step: 3, tone: 'info', icon: 'campaign', title: 'Tes selesai. Menunggu pengumuman',
+                    desc: 'Hasil seleksi terbit paling lambat 1 hari kerja setelah tes dan langsung tampil di halaman ini.', actions: [] },
+                diterima: { step: 4, tone: 'success', icon: 'celebration', title: 'Selamat, Anda diterima di ' + data.prodi + '!',
+                    desc: 'Lakukan daftar ulang paling lambat [TANGGAL] untuk mengamankan kursi Anda.',
+                    actions: [{ label: 'Mulai Daftar Ulang', icon: 'arrow_forward', act: 'daftarulang', primary: true }, { label: 'Unduh Surat Penerimaan', icon: 'download', act: 'print' }] }
+            };
+            var SUB = function (i, st) {
+                return [
+                    'Terkirim ' + tglKirim,
+                    st.attention ? 'Perlu perbaikan berkas' : (st.step > 1 ? 'Berkas lolos verifikasi' : 'Maksimal 1×24 jam kerja'),
+                    tglTes + ', 09.00–15.00 WIB',
+                    st.step > 3 ? 'Dinyatakan diterima' : '1 hari kerja setelah tes',
+                    'Batas [TANGGAL]'
+                ][i];
+            };
+
+            function renderStatus(key) {
+                var st = STATES[key], tone = TONE[st.tone], cardEl = $('#status-card');
+                cardEl.className = 'rounded-lg p-gutter-lg sm:p-gutter-xl border ' + tone.card;
+                $('[data-status-icon-wrap]').className = 'w-12 h-12 shrink-0 rounded-full flex items-center justify-center ' + tone.icon;
+                $('[data-status-icon]').textContent = st.icon;
+                var stepLabel = 'Tahap ' + (st.step + 1) + ' dari 5 • ' + STEPS[st.step];
+                $('[data-status-step]').className = 'inline-flex items-center px-2.5 py-0.5 rounded-full font-label text-label-sm uppercase tracking-wide mb-2 ' + tone.step;
+                $('[data-status-step]').textContent = stepLabel;
+                $('[data-banner-step]').textContent = 'Tahap ' + (st.step + 1) + ' dari 5';
+                $('[data-banner-stage]').textContent = STEPS[st.step];
+                $('[data-banner-bar]').style.width = ((st.step + 1) / STEPS.length * 100) + '%';
+                $('[data-status-title]').textContent = st.title;
+                $('[data-status-desc]').textContent = st.desc;
+                var acts = $('[data-status-actions]'); acts.innerHTML = '';
+                st.actions.forEach(function (a) {
+                    var b = document.createElement('button'); b.type = 'button';
+                    b.className = 'inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 rounded-full font-label text-label-lg transition-colors ' + (a.primary ? tone.btn : tone.btn2);
+                    b.innerHTML = '<span class="material-symbols-outlined text-title-md" aria-hidden="true">' + a.icon + '</span>';
+                    b.appendChild(document.createTextNode(a.label));
+                    b.addEventListener('click', function () { doAction(a.act); });
+                    acts.appendChild(b);
+                });
+
+                // Tahapan
+                var ol = $('#tahapan'); ol.innerHTML = '';
+                STEPS.forEach(function (name, i) {
+                    var state = i < st.step ? 'done' : (i === st.step ? (st.attention ? 'attention' : 'current') : 'todo');
+                    if (key === 'diterima' && i === 3) state = 'done';
+                    var li = document.createElement('li'); li.className = 'relative flex gap-gutter-md pb-gutter-lg last:pb-0';
+                    if (i === st.step || state === 'current' || state === 'attention') li.setAttribute('aria-current', 'step');
+                    var dotCls = {
+                        done: 'bg-light-primary text-light-on-primary', current: 'bg-light-secondary-container text-dark-on-secondary border-2 border-light-primary ring-4 ring-light-secondary-container/40',
+                        attention: 'bg-warning text-on-warning ring-4 ring-warning/20', todo: 'bg-white text-light-on-surface-variant border border-light-outline-variant'
+                    }[state];
+                    var dotIcon = { done: '<span class="material-symbols-outlined text-title-md" aria-hidden="true">check</span>', attention: '<span class="material-symbols-outlined text-title-md" aria-hidden="true">priority_high</span>' }[state] || String(i + 1);
+                    var line = i < STEPS.length - 1 ? '<span class="absolute left-[15px] top-9 bottom-1 w-0.5 ' + (i < st.step ? 'bg-light-primary' : 'bg-light-outline-variant') + '" aria-hidden="true"></span>' : '';
+                    var label = { done: 'Selesai', current: 'Sedang berlangsung', attention: 'Perlu tindakan', todo: 'Belum dimulai' }[state];
+                    li.innerHTML = line + '<span class="relative z-10 w-8 h-8 shrink-0 rounded-full flex items-center justify-center font-label text-label-lg ' + dotCls + '">' + dotIcon + '</span>' +
+                        '<span class="pt-1"><span class="block font-title text-title-md ' + (state === 'todo' ? 'text-light-on-surface-variant' : 'text-light-on-surface') + '"></span>' +
+                        '<span class="block font-body text-body-sm text-light-on-surface-variant"></span><span class="sr-only"></span></span>';
+                    var spans = li.querySelectorAll('.pt-1 > span');
+                    spans[0].textContent = name; spans[1].textContent = SUB(i, st); spans[2].textContent = ' (' + label + ')';
+                    ol.appendChild(li);
+                });
+
+                // Dokumen
+                var docs = [
+                    { name: 'Pas Foto', file: 'pas-foto.jpg', status: st.step >= 2 || key === 'revisi' ? 'ok' : 'wait' },
+                    { name: 'KTP/KK', file: 'ktp-kk.pdf', status: key === 'revisi' ? 'fix' : (st.step >= 2 ? 'ok' : 'wait') }
+                ];
+                var badge = { ok: ['Terverifikasi', 'bg-success-container text-on-success-container'], wait: ['Menunggu verifikasi', 'bg-light-surface-container text-light-on-surface-variant'], fix: ['Perlu diperbaiki', 'bg-warning-container text-on-warning-container'] };
+                var ul = $('#dokumen'); ul.innerHTML = '';
+                docs.forEach(function (d) {
+                    var li = document.createElement('li'); li.className = 'py-3 flex flex-wrap items-center justify-between gap-gutter-sm';
+                    li.innerHTML = '<span class="flex items-center gap-gutter-sm min-w-0"><span class="material-symbols-outlined text-light-primary" aria-hidden="true">' + (d.file.slice(-3) === 'pdf' ? 'picture_as_pdf' : 'image') + '</span>' +
+                        '<span class="min-w-0"><span data-docname class="block font-label text-label-lg text-light-on-surface"></span><span data-docfile class="block font-body text-body-sm text-light-on-surface-variant truncate"></span></span></span>' +
+                        '<span data-docactions class="flex items-center gap-gutter-sm"><span data-badge class="px-2.5 py-0.5 rounded-full font-label text-label-sm ' + badge[d.status][1] + '"></span></span>';
+                    li.querySelector('[data-docname]').textContent = d.name; li.querySelector('[data-docfile]').textContent = d.file;
+                    li.querySelector('[data-badge]').textContent = badge[d.status][0];
+                    if (d.status === 'fix') {
+                        var b = document.createElement('button'); b.type = 'button'; b.className = 'font-label text-label-md text-light-primary underline underline-offset-4';
+                        b.textContent = 'Unggah ulang'; b.addEventListener('click', function () { doAction('reupload'); });
+                        li.querySelector('[data-docactions]').appendChild(b);
+                    }
+                    ul.appendChild(li);
+                });
+            }
+
+            /* ---------- Aksi ---------- */
+            var toastEl = $('#toast'), toastTimer;
+            function toast(msg) {
+                toastEl.textContent = msg;
+                toastEl.classList.remove('opacity-0', 'translate-y-4');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(function () { toastEl.classList.add('opacity-0', 'translate-y-4'); }, 4000);
+            }
+            function doAction(act) {
+                if (act === 'print') {
+                    var rows = [['No. pendaftaran', data.nomor], ['Nama', data.nama], ['Program studi', data.prodi], ['Jalur', data.jalur], ['Jadwal tes', tglTes], ['Waktu', '09.00–15.00 WIB (online)']];
+                    var tb = $('[data-kartu]'); tb.innerHTML = '';
+                    rows.forEach(function (r) {
+                        var tr = document.createElement('tr'), a = document.createElement('td'), b = document.createElement('td');
+                        a.style.cssText = 'padding:4px 16px 4px 0;color:#3E4949;'; b.style.cssText = 'padding:4px 0;font-weight:600;';
+                        a.textContent = r[0]; b.textContent = r[1]; tr.appendChild(a); tr.appendChild(b); tb.appendChild(tr);
+                    });
+                    window.print();
+                } else if (act === 'reupload') {
+                    $('#reupload').click();
+                } else if (act === 'faq') {
+                    window.location.href = 'index.html#faq';
+                } else if (act === 'daftarulang') {
+                    toast('Halaman daftar ulang belum tersedia di prototipe ini.');
+                }
+            }
+            $('#reupload').addEventListener('change', function () {
+                var f = this.files[0]; if (!f) return;
+                if (f.type !== 'application/pdf') { toast('File harus berformat PDF.'); this.value = ''; return; }
+                if (f.size > 5 * 1048576) { toast('Ukuran file maksimal 5 MB.'); this.value = ''; return; }
+                toast('KTP/KK berhasil diunggah ulang. Panitia akan memverifikasi kembali.');
+                setStatus('verifikasi'); this.value = '';
+            });
+
+            var demo = $('#demo-status');
+            function setStatus(key) { store.set('pmbUim.demoStatus', key); demo.value = key; renderStatus(key); }
+            demo.addEventListener('change', function () { setStatus(demo.value); });
+            setStatus(store.get('pmbUim.demoStatus') || 'verifikasi');
+
+            $('#btn-keluar').addEventListener('click', function () { store.del('pmbUim.session'); window.location.href = 'login.html'; });
+        })();
+    </script>
+</body>
+
+</html>

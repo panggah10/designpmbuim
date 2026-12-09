@@ -1,0 +1,59 @@
+/* Gaya bersama halaman PMB UIM (beranda, formulir, login, dashboard) */
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+    display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+    box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+}
+
+/* Atribut hidden harus selalu menang atas kelas display Tailwind (grid/flex) */
+[hidden] { display: none !important; }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+section[id] { scroll-margin-top: 72px; }
+@media (min-width: 1024px) { section[id] { scroll-margin-top: 88px; } }
+
+summary::-webkit-details-marker { display: none; }
+
+a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+    outline: 2px solid #006064; outline-offset: 2px;
+}
+.on-dark a:focus-visible, .on-dark button:focus-visible { outline-color: #FDBF3C; }
+
+/* ---------- Isian formulir ---------- */
+.pmb-input {
+    display: block; width: 100%;
+    border: 1px solid #BDC9C9; border-radius: 12px; background: #FFFFFF;
+    padding: 12px 14px; color: #151D1E;
+    font-family: inherit; font-size: 16px; line-height: 24px; /* 16px mencegah iOS memperbesar layar */
+    transition: border-color 120ms ease-out, box-shadow 120ms ease-out;
+}
+.pmb-input::placeholder { color: #6E797A; }
+.pmb-input:hover { border-color: #6E797A; }
+.pmb-input:focus { outline: none; border-color: #006064; box-shadow: 0 0 0 3px rgba(0, 96, 100, .18); }
+.pmb-input[aria-invalid="true"] { border-color: #BA1A1A; }
+.pmb-input[aria-invalid="true"]:focus { box-shadow: 0 0 0 3px rgba(186, 26, 26, .15); }
+.pmb-input:disabled, .pmb-input[readonly] { background: #ECF5F6; color: #3E4949; cursor: not-allowed; }
+select.pmb-input {
+    appearance: none; -webkit-appearance: none; padding-right: 44px; cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%233E4949' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 14px center;
+}
+select.pmb-input:disabled { cursor: not-allowed; }
+
+input[type="checkbox"], input[type="radio"] { accent-color: #006064; width: 18px; height: 18px; flex-shrink: 0; }
+
+/* Penanda error untuk pilihan, chip, dan area unggah */
+.has-error .pmb-choice, .has-error [data-dropzone] { border-color: #BA1A1A; }
+
+/* ---------- Cetak kartu peserta (dashboard) ---------- */
+#kartu-cetak { display: none; }
+@media print {
+    body > *:not(#kartu-cetak) { display: none !important; }
+    #kartu-cetak { display: block !important; }
+    @page { size: A5 landscape; margin: 12mm; }
+}

@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Penerimaan Mahasiswa Baru Universitas Islam Mulia Yogyakarta: program studi, biaya, jalur beasiswa, alur pendaftaran, dan jadwal gelombang.">
+    <meta name="theme-color" content="#006064">
+    <title>PMB Universitas Islam Mulia Yogyakarta</title>
+    <link rel="icon" href="img/logo-uim.png">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="assets/tailwind-config.js"></script>
+    <script src="assets/layout.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/pmb.css">
+</head>
+
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+    <!--
+        CATATAN DEVELOPER: ganti tautan placeholder berikut dengan URL asli:
+        #rincian-biaya, #prodi-*, #peta, media sosial, dan wa.me/62XXXXXXXXXX.
+    -->
+    <a href="#konten"
+        class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:px-gutter-md focus:py-2 focus:rounded-md focus:bg-light-primary focus:text-light-on-primary font-label text-label-lg">Lewati
+        ke konten utama</a>
+
+    <div class="min-h-screen flex flex-col">
+
+        <!-- Top Bar & Sticky Header (dimuat dari assets/layout.js) -->
+        <pmb-header mode="landing"></pmb-header>
+
+        <main id="konten" tabindex="-1" class="flex-1 flex flex-col focus:outline-none">
+
+            <!-- 3. Hero: panel teks + slider foto.
+                 Desktop: teks di kiri, foto di kanan. HP: foto di atas, teks di bawah.
+                 Foto disimpan di folder img/ (slide-N.webp + versi 800 px untuk HP).
+                 Slider berganti tiap 6 detik, berhenti saat disentuh/di-hover/difokus,
+                 punya tombol jeda, dan tidak bergerak bila pengguna memilih "kurangi animasi". -->
+            <section id="beranda" class="on-dark relative overflow-hidden bg-[#00363A] text-white">
+                <div class="flex flex-col lg:grid lg:grid-cols-12 lg:min-h-[600px]">
+
+                    <!-- Panel teks -->
+                    <div class="relative lg:col-span-6 xl:col-span-5 flex items-center">
+                        <svg class="absolute inset-0 w-full h-full opacity-10 pointer-events-none text-white"
+                            aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <pattern id="islamic-geo-hero" width="72" height="72" patternUnits="userSpaceOnUse">
+                                    <path d="M36 4 L45 27 L68 36 L45 45 L36 68 L27 45 L4 36 L27 27 Z" fill="none"
+                                        stroke="currentColor" stroke-width="1"></path>
+                                    <rect x="18" y="18" width="36" height="36" fill="none" stroke="currentColor"
+                                        stroke-width="0.75" transform="rotate(45 36 36)"></rect>
+                                    <circle cx="36" cy="36" r="7" fill="none" stroke="currentColor" stroke-width="0.75">
+                                    </circle>
+                                </pattern>
+                            </defs>
+                            <rect width="100%" height="100%" fill="url(#islamic-geo-hero)"></rect>
+                        </svg>
+                        <div
+                            class="relative z-10 w-full px-gutter-md sm:px-gutter-lg lg:pl-[max(1.5rem,calc((100vw_-_72rem)/2))] lg:pr-gutter-xl pt-6 pb-10 lg:py-section">
+                            <div class="max-w-xl flex flex-col gap-gutter-md lg:gap-gutter-lg">
+                                <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-white text-balance"
+                                    data-design-text-token="display-lg">
+                                    Kuliah Berbasis Nilai Islam di Yogyakarta
+                                </h1>
+
+                                <ul class="flex flex-wrap gap-gutter-sm" aria-label="Keunggulan">
+                                    <li
+                                        class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-white/10 border border-white/20 font-label text-label-lg">
+                                        <span class="material-symbols-outlined text-title-md"
+                                            aria-hidden="true">bolt</span>Seleksi 1 Hari
+                                    </li>
+                                    <li
+                                        class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-white/10 border border-white/20 font-label text-label-lg">
+                                        <span class="material-symbols-outlined text-title-md"
+                                            aria-hidden="true">workspace_premium</span>Beasiswa Tahfidz s.d. 100%
+                                    </li>
+                                </ul>
+
+                                <p class="font-body text-body-lg text-white/90 text-pretty"
+                                    data-design-text-token="body-lg">
+                                    Kampus modern di Yogyakarta yang memadukan keilmuan sains, kesehatan, dan pendidikan
+                                    dengan
+                                    pembinaan akhlak Islami.
+                                </p>
+
+                                <div
+                                    class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-md sm:gap-gutter-lg">
+                                    <a href="register.html"
+                                        class="inline-flex items-center justify-center gap-gutter-xs px-gutter-xl py-3.5 rounded-full bg-light-secondary-container text-light-on-secondary-container hover:bg-brand-mustard transition-colors duration-state-change">
+                                        <span class="font-label text-label-lg">Daftar Sekarang</span>
+                                        <span class="material-symbols-outlined text-title-md"
+                                            aria-hidden="true">arrow_forward</span>
+                                    </a>
+                                    <a href="login.html"
+                                        class="font-label text-label-lg text-white underline underline-offset-4 decoration-white/60 hover:decoration-white text-center sm:text-left py-1">
+                                        Cek Status Seleksi
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slider foto -->
+                    <div id="hero-slider" role="region" aria-roledescription="carousel" aria-label="Foto suasana kampus"
+                        class="relative order-first lg:order-none lg:col-span-6 xl:col-span-7 aspect-[3/2] sm:aspect-[16/9] lg:aspect-auto bg-[#00292C]">
+                        <div data-slide role="group" aria-roledescription="slide" aria-label="Foto 1 dari 3"
+                            class="absolute inset-0 transition-opacity duration-1000 motion-reduce:transition-none opacity-100">
+                            <img src="img/slide-1.webp" srcset="img/slide-1-800.webp 800w, img/slide-1.webp 1500w"
+                                sizes="(min-width: 1280px) 58vw, (min-width: 1024px) 50vw, 100vw"
+                                alt="Empat mahasiswi tersenyum sambil memegang laptop, tablet, dan buku" width="1500"
+                                height="1001" fetchpriority="high" decoding="async"
+                                class="w-full h-full object-cover object-[50%_30%]" onerror="this.style.display='none'">
+                        </div>
+                        <div data-slide role="group" aria-roledescription="slide" aria-label="Foto 2 dari 3"
+                            class="absolute inset-0 transition-opacity duration-1000 motion-reduce:transition-none opacity-0"
+                            aria-hidden="true">
+                            <img src="img/slide-2.webp" srcset="img/slide-2-800.webp 800w, img/slide-2.webp 1500w"
+                                sizes="(min-width: 1280px) 58vw, (min-width: 1024px) 50vw, 100vw"
+                                alt="Mahasiswi membaca dan berdiskusi di perpustakaan" width="1500" height="1001"
+                                loading="lazy" decoding="async" class="w-full h-full object-cover object-[50%_35%]"
+                                onerror="this.style.display='none'">
+                        </div>
+                        <div data-slide role="group" aria-roledescription="slide" aria-label="Foto 3 dari 3"
+                            class="absolute inset-0 transition-opacity duration-1000 motion-reduce:transition-none opacity-0"
+                            aria-hidden="true">
+                            <img src="img/slide-3.webp" srcset="img/slide-3-800.webp 800w, img/slide-3.webp 1500w"
+                                sizes="(min-width: 1280px) 58vw, (min-width: 1024px) 50vw, 100vw"
+                                alt="Dosen memaparkan materi di depan mahasiswa dalam ruang diskusi" width="1500"
+                                height="1001" loading="lazy" decoding="async"
+                                class="w-full h-full object-cover object-[60%_35%]" onerror="this.style.display='none'">
+                        </div>
+
+                        <!-- Gradasi penyambung foto ke panel teal -->
+                        <div class="lg:hidden absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#00363A] to-transparent pointer-events-none"
+                            aria-hidden="true"></div>
+                        <div class="hidden lg:block absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-[#00363A] to-transparent pointer-events-none"
+                            aria-hidden="true"></div>
+
+                        <!-- Kontrol slider -->
+                        <div
+                            class="absolute bottom-3 right-3 lg:bottom-6 lg:right-6 z-20 flex items-center gap-gutter-xs rounded-full bg-black/40 backdrop-blur-sm pl-2 pr-1 py-1">
+                            <div class="flex items-center">
+                                <button type="button" data-dot aria-label="Tampilkan foto 1" aria-current="true"
+                                    class="h-6 px-1 inline-flex items-center justify-center">
+                                    <span
+                                        class="block h-2 rounded-full transition-all duration-surface-enter w-6 bg-white"></span>
+                                </button>
+                                <button type="button" data-dot aria-label="Tampilkan foto 2" aria-current="false"
+                                    class="h-6 px-1 inline-flex items-center justify-center">
+                                    <span
+                                        class="block h-2 rounded-full transition-all duration-surface-enter w-2 bg-white/50"></span>
+                                </button>
+                                <button type="button" data-dot aria-label="Tampilkan foto 3" aria-current="false"
+                                    class="h-6 px-1 inline-flex items-center justify-center">
+                                    <span
+                                        class="block h-2 rounded-full transition-all duration-surface-enter w-2 bg-white/50"></span>
+                                </button>
+                            </div>
+                            <button type="button" data-toggle aria-label="Jeda slideshow"
+                                class="w-8 h-8 inline-flex items-center justify-center rounded-full text-white hover:bg-white/15">
+                                <span class="material-symbols-outlined text-title-md" aria-hidden="true">pause</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Trust Strip -->
+            <section aria-label="Statistik Institusi"
+                class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md sm:px-gutter-lg py-gutter-md sm:py-gutter-lg">
+                <div
+                    class="max-w-6xl mx-auto grid grid-cols-3 gap-gutter-xs sm:gap-gutter-lg text-center divide-x divide-light-outline-variant">
+                    <div class="flex flex-col gap-1 px-gutter-xs sm:px-gutter-md min-w-0">
+                        <span
+                            class="font-headline text-title-lg sm:text-headline-md text-light-primary break-words tabular-nums"
+                            data-design-text-token="headline-md">8</span>
+                        <span class="font-body text-body-sm sm:text-body-md text-light-on-surface-variant"
+                            data-design-text-token="body-md">Program Studi Terdaftar</span>
+                    </div>
+                    <div class="flex flex-col gap-1 px-gutter-xs sm:px-gutter-md min-w-0">
+                        <span class="font-headline text-title-lg sm:text-headline-md text-light-primary break-words"
+                            data-design-text-token="headline-md">BAIK</span>
+                        <span class="font-body text-body-sm sm:text-body-md text-light-on-surface-variant"
+                            data-design-text-token="body-md">Akreditasi Institusi</span>
+                    </div>
+                    <div class="flex flex-col gap-1 px-gutter-xs sm:px-gutter-md min-w-0">
+                        <span
+                            class="font-headline text-title-lg sm:text-headline-md text-light-primary break-words tabular-nums"
+                            data-design-text-token="headline-md">9</span>
+                        <span class="font-body text-body-sm sm:text-body-md text-light-on-surface-variant"
+                            data-design-text-token="body-md">Pilihan Jalur Masuk</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. Program Studi (2 Faculty Columns Side by Side) -->
+            <section id="prodi" class="px-gutter-md sm:px-gutter-lg py-10 lg:py-section">
+                <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+                    <div class="flex flex-col gap-gutter-xs">
+                        <h2 class="font-headline text-headline-md lg:text-headline-lg text-light-on-surface"
+                            data-design-text-token="headline-lg">Pilihan Program Studi</h2>
+                        <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose"
+                            data-design-text-token="body-lg">
+                            Klik program studi untuk melihat detail kurikulum, profil lulusan, dan prospek karier.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-start">
+                        <!-- Faculty 1: FSTK -->
+                        <div class="flex flex-col gap-gutter-md">
+                            <div
+                                class="pb-gutter-sm border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                                <h3 class="font-headline text-headline-sm text-light-primary"
+                                    data-design-text-token="headline-sm">Fakultas Sains, Teknologi &amp; Kesehatan</h3>
+                                <span class="font-label text-label-md text-light-on-surface-variant"
+                                    data-design-text-token="label-md">4 Prodi</span>
+                            </div>
+
+                            <div class="flex flex-col gap-gutter-sm">
+                                <a href="#prodi-informatika"
+                                    class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-4 flex items-center justify-between gap-gutter-sm hover:border-light-primary transition-colors">
+                                    <div class="flex flex-col gap-0.5 min-w-0">
+                                        <span class="font-title text-title-md text-light-on-surface"
+                                            data-design-text-token="title-md">Informatika</span>
+                                        <span class="font-body text-body-sm text-light-on-surface-variant"
+                                            data-design-text-token="body-sm">Jenjang S1 • Sarjana</span>
+                                    </div>
+                                    <div class="flex items-center gap-gutter-xs shrink-0">
+                                        <span
+                                            class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm"
+                                            data-design-text-token="label-sm">BAIK</span>
+                                        <span
+                                            class="material-symbols-outlined text-light-on-surface-variant text-title-md"
+                                            aria-hidden="true">chevron_right</span>
+                                    </div>
+                                </a>
+
+                                <a href="#prodi-adminkes"
+                                    class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-4 flex items-center justify-between gap-gutter-sm hover:border-light-primary transition-colors">
+                                    <div class="flex flex-col gap-0.5 min-w-0">
+                                        <span class="font-title text-title-md text-light-on-surface"
+                                            data-design-text-token="title-md">Administrasi Kesehatan</span>
+                                        <span class="font-body text-body-sm text-light-on-surface-variant"
+                                            data-design-text-token="body-sm">Jenjang S1 • Sarjana</span>
+                                    </div>
+                                    <div class="flex items-center gap-gutter-xs shrink-0">
+                                        <span
+                                            class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm"
+                                            data-design-text-token="label-sm">BAIK</span>
+                                        <span
+                                            class="material-symbols-outlined text-light-on-surface-variant text-title-md"
+                                            aria-hidden="true">chevron_right</span>
+                                    </div>
+                                </a>
+
+                                <a href="#prodi-perpustakaan"
+                                    class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-4 flex items-center justify-between gap-gutter-sm hover:border-light-primary transition-colors">
+                                    <div class="flex flex-col gap-0.5 min-w-0">
+                                        <span class="font-title text-title-md text-light-on-surface"
+                                            data-design-text-token="title-md">Perpustakaan &amp; Sains Informasi</span>
+                                        <span class="font-body text-body-sm text-light-on-surface-variant"
+                                            data-design-text-token="body-sm">Jenjang S1 • Sarjana</span>
+                                    </div>
+                                    <div class="flex items-center gap-gutter-xs shrink-0">
+                                        <span
+                                            class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm"
+                                            data-design-text-token="label-sm">BAIK</span>
+                                        <span
+                                            class="material-symbols-outlined text-light-on-surface-variant text-title-md"
+                                            aria-hidden="true">chevron_right</span>
+                                    </div>
+                                </a>
+
+                                <a href="#prodi-kebidanan"
+                                    class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-4 flex items-center justify-between gap-gutter-sm hover:border-light-primary transition-colors">
+                                    <div class="flex flex-col gap-0.5 min-w-0">
+                                        <span class="font-title text-title-md text-light-on-surface"
+                                            data-design-text-token="title-md">Kebidanan</span>
+                                        <span class="font-body text-body-sm text-light-on-surface-variant"
+                                            data-design-text-token="body-sm">Jenjang D3 • Diploma III</span>
+                                    </div>
+                                    <div class="flex items-center gap-gutter-xs shrink-0">
+                                        <span
+                                            class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm"
+                                            data-design-text-token="label-sm">BAIK SEKALI</span>
+                                        <span
+                                            class="material-symbols-outlined text-light-on-surface-variant text-title-md"
+                                            aria-hidden="true">chevron_right</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Faculty 2: FPH -->
+                        <div class="flex flex-col gap-gutter-md">
+                            <div
+                                class="pb-gutter-sm border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                                <h3 class="font-headline text-headline-sm text-light-primary"
+                                    data-design-text-token="headline-sm">Fakultas Psikologi &amp; Pendidikan</h3>
+                                <span class="font-label text-label-md text-light-on-surface-variant"
+                                    data-design-text-token="label-md">4 Prodi</span>
+                            </div>
+
+                            <div class="flex flex-col gap-gutter-sm">
+                                <a href="#prodi-psikologi"
+                                    class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-4 flex items-center justify-between gap-gutter-sm hover:border-light-primary transition-colors">
+                                    <div class="flex flex-col gap-0.5 min-w-0">
+                                        <span class="font-title text-title-md text-light-on-surface"
+                                            data-design-text-token="title-md">Psikologi</span>
+                                        <span class="font-body text-body-sm text-light-on-surface-variant"
+                                            data-design-text-token="body-sm">Jenjang S1 • Sarjana</span>
+                                    </div>
+                                    <div class="flex items-center gap-gutter-xs shrink-0">
+                                        <span
+                                            class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm"
+                                            data-design-text-token="label-sm">BAIK</span>
+                                        <span
+                                            class="material-symbols-outlined text-light-on-surface-variant text-title-md"
+                                            aria-hidden="true">chevron_right</span>
+                                    </div>
+                                </a>
+
+                                <a href="#prodi-pgsd"
+                                    class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-4 flex items-center justify-between gap-gutter-sm hover:border-light-primary transition-colors">
+                                    <div class="flex flex-col gap-0.5 min-w-0">
+                                        <span class="font-title text-title-md text-light-on-surface"
+                                            data-design-text-token="title-md">Pendidikan Guru Sekolah Dasar</span>
+                                        <span class="font-body text-body-sm text-light-on-surface-variant"
+                                            data-design-text-token="body-sm">Jenjang S1 • Sarjana</span>
+                                    </div>
+                                    <div class="flex items-center gap-gutter-xs shrink-0">
+                                        <span
+                                            class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm"
+                                            data-design-text-token="label-sm">BAIK</span>
+                                        <span
+                                            class="material-symbols-outlined text-light-on-surface-variant text-title-md"
+                                            aria-hidden="true">chevron_right</span>
+                                    </div>
+                                </a>
+
+                                <a href="#prodi-matematika"
+                                    class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-4 flex items-center justify-between gap-gutter-sm hover:border-light-primary transition-colors">
+                                    <div class="flex flex-col gap-0.5 min-w-0">
+                                        <span class="font-title text-title-md text-light-on-surface"
+                                            data-design-text-token="title-md">Pendidikan Matematika</span>
+                                        <span class="font-body text-body-sm text-light-on-surface-variant"
+                                            data-design-text-token="body-sm">Jenjang S1 • Sarjana</span>
+                                    </div>
+                                    <div class="flex items-center gap-gutter-xs shrink-0">
+                                        <span
+                                            class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm"
+                                            data-design-text-token="label-sm">BAIK</span>
+                                        <span
+                                            class="material-symbols-outlined text-light-on-surface-variant text-title-md"
+                                            aria-hidden="true">chevron_right</span>
+                                    </div>
+                                </a>
+
+                                <a href="#prodi-inggris"
+                                    class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-4 flex items-center justify-between gap-gutter-sm hover:border-light-primary transition-colors">
+                                    <div class="flex flex-col gap-0.5 min-w-0">
+                                        <span class="font-title text-title-md text-light-on-surface"
+                                            data-design-text-token="title-md">Pendidikan Bahasa Inggris</span>
+                                        <span class="font-body text-body-sm text-light-on-surface-variant"
+                                            data-design-text-token="body-sm">Jenjang S1 • Sarjana</span>
+                                    </div>
+                                    <div class="flex items-center gap-gutter-xs shrink-0">
+                                        <span
+                                            class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm"
+                                            data-design-text-token="label-sm">BAIK</span>
+                                        <span
+                                            class="material-symbols-outlined text-light-on-surface-variant text-title-md"
+                                            aria-hidden="true">chevron_right</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 6. Biaya & Beasiswa (Summary Card + 6-Row Comparison Table) -->
+            <section id="biaya-beasiswa"
+                class="bg-light-surface-container-low border-y border-light-outline-variant px-gutter-md sm:px-gutter-lg py-10 lg:py-section">
+                <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+                    <div
+                        class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-gutter-md lg:gap-gutter-lg">
+                        <div class="flex flex-col gap-gutter-xs">
+                            <h2 class="font-headline text-headline-md lg:text-headline-lg text-light-on-surface"
+                                data-design-text-token="headline-lg">Biaya &amp; Jalur Beasiswa</h2>
+                            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose"
+                                data-design-text-token="body-lg">
+                                Rincian biaya kuliah transparan serta perbandingan 6 jalur pendaftaran dan beasiswa.
+                            </p>
+                        </div>
+
+                        <!-- Biaya Summary Card -->
+                        <div
+                            class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md sm:px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg shrink-0">
+                            <div class="flex flex-col">
+                                <span class="font-body text-body-sm text-light-on-surface-variant"
+                                    data-design-text-token="body-sm">Biaya per semester mulai</span>
+                                <span class="font-headline text-headline-sm text-light-primary tabular-nums"
+                                    data-design-text-token="headline-sm">Rp 0</span>
+                            </div>
+                            <a href="#rincian-biaya"
+                                class="font-label text-label-md text-light-primary underline underline-offset-4"
+                                data-design-text-token="label-md">
+                                Lihat rincian biaya
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Comparison Table (6 Jalur Rows) -->
+                    <div data-component-id="table-standard" data-component-type="table"
+                        data-component-variant="standard"
+                        class="hidden lg:block w-full overflow-x-auto rounded-md border border-light-outline-variant bg-light-surface-container-lowest">
+                        <table class="w-full text-left border-collapse">
+                            <thead class="bg-light-surface-container border-b border-light-outline-variant">
+                                <tr>
+                                    <th scope="col"
+                                        class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface-variant"
+                                        data-design-text-token="label-md">Jalur Masuk</th>
+                                    <th scope="col"
+                                        class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface-variant"
+                                        data-design-text-token="label-md">Potongan Biaya</th>
+                                    <th scope="col"
+                                        class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface-variant"
+                                        data-design-text-token="label-md">Syarat Utama</th>
+                                    <th scope="col"
+                                        class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface-variant"
+                                        data-design-text-token="label-md">Jenis Tes</th>
+                                    <th scope="col"
+                                        class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface-variant"
+                                        data-design-text-token="label-md">Batas Waktu</th>
+                                    <th scope="col"
+                                        class="px-gutter-md py-3.5 text-right font-label text-label-md text-light-on-surface-variant"
+                                        data-design-text-token="label-md">Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-light-outline-variant">
+                                <tr class="hover:bg-light-surface-container-low/60">
+                                    <td class="px-gutter-md py-4 font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Beasiswa Tahfidz</td>
+                                    <td class="px-gutter-md py-4">
+                                        <span
+                                            class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
+                                            data-design-text-token="label-sm">[DISKON]</span>
+                                    </td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Syahadah hafalan [ANGKA] juz</td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Uji tasmi&#39; &amp; wawancara</td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant tabular-nums"
+                                        data-design-text-token="body-md">[TANGGAL]</td>
+                                    <td class="px-gutter-md py-4 text-right">
+                                        <a href="register.html?jalur=tahfidz" aria-label="Pilih jalur Beasiswa Tahfidz"
+                                            class="font-label text-label-md text-light-primary hover:underline"
+                                            data-design-text-token="label-md">Pilih Jalur <span
+                                                aria-hidden="true">→</span></a>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-light-surface-container-low/60">
+                                    <td class="px-gutter-md py-4 font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Beasiswa Santri</td>
+                                    <td class="px-gutter-md py-4">
+                                        <span
+                                            class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
+                                            data-design-text-token="label-sm">[DISKON]</span>
+                                    </td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Surat rekomendasi pondok pesantren</td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Seleksi berkas &amp; wawancara</td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant tabular-nums"
+                                        data-design-text-token="body-md">[TANGGAL]</td>
+                                    <td class="px-gutter-md py-4 text-right">
+                                        <a href="register.html" aria-label="Pilih jalur Beasiswa Santri"
+                                            class="font-label text-label-md text-light-primary hover:underline"
+                                            data-design-text-token="label-md">Pilih Jalur <span
+                                                aria-hidden="true">→</span></a>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-light-surface-container-low/60">
+                                    <td class="px-gutter-md py-4 font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Beasiswa Rapor</td>
+                                    <td class="px-gutter-md py-4">
+                                        <span
+                                            class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
+                                            data-design-text-token="label-sm">[DISKON]</span>
+                                    </td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Nilai rapor semester 1–5</td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Tanpa tes tulis</td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant tabular-nums"
+                                        data-design-text-token="body-md">[TANGGAL]</td>
+                                    <td class="px-gutter-md py-4 text-right">
+                                        <a href="register.html" aria-label="Pilih jalur Beasiswa Rapor"
+                                            class="font-label text-label-md text-light-primary hover:underline"
+                                            data-design-text-token="label-md">Pilih Jalur <span
+                                                aria-hidden="true">→</span></a>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-light-surface-container-low/60">
+                                    <td class="px-gutter-md py-4 font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Beasiswa UTBK</td>
+                                    <td class="px-gutter-md py-4">
+                                        <span
+                                            class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
+                                            data-design-text-token="label-sm">[DISKON]</span>
+                                    </td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Sertifikat skor UTBK-SNBT</td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Tanpa tes tulis</td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant tabular-nums"
+                                        data-design-text-token="body-md">[TANGGAL]</td>
+                                    <td class="px-gutter-md py-4 text-right">
+                                        <a href="register.html" aria-label="Pilih jalur Beasiswa UTBK"
+                                            class="font-label text-label-md text-light-primary hover:underline"
+                                            data-design-text-token="label-md">Pilih Jalur <span
+                                                aria-hidden="true">→</span></a>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-light-surface-container-low/60">
+                                    <td class="px-gutter-md py-4 font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Jalur Reguler</td>
+                                    <td class="px-gutter-md py-4">
+                                        <span
+                                            class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm"
+                                            data-design-text-token="label-sm">[BIAYA]</span>
+                                    </td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Lulusan SMA/SMK/MA sederajat</td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Tes CBT &amp; wawancara online</td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant tabular-nums"
+                                        data-design-text-token="body-md">[TANGGAL]</td>
+                                    <td class="px-gutter-md py-4 text-right">
+                                        <a href="register.html?jalur=reguler" aria-label="Pilih jalur Jalur Reguler"
+                                            class="font-label text-label-md text-light-primary hover:underline"
+                                            data-design-text-token="label-md">Pilih Jalur <span
+                                                aria-hidden="true">→</span></a>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-light-surface-container-low/60">
+                                    <td class="px-gutter-md py-4 font-title text-title-md text-light-on-surface"
+                                        data-design-text-token="title-md">Jalur Pindahan</td>
+                                    <td class="px-gutter-md py-4">
+                                        <span
+                                            class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm"
+                                            data-design-text-token="label-sm">[KONVERSI]</span>
+                                    </td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Transkrip nilai &amp; surat pindah</td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant"
+                                        data-design-text-token="body-md">Evaluasi SKS &amp; wawancara</td>
+                                    <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant tabular-nums"
+                                        data-design-text-token="body-md">[TANGGAL]</td>
+                                    <td class="px-gutter-md py-4 text-right">
+                                        <a href="register.html" aria-label="Pilih jalur Jalur Pindahan"
+                                            class="font-label text-label-md text-light-primary hover:underline"
+                                            data-design-text-token="label-md">Pilih Jalur <span
+                                                aria-hidden="true">→</span></a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Kartu jalur untuk HP & tablet (menggantikan tabel di layar kecil) -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md lg:hidden">
+                        <article
+                            class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+                            <div class="flex items-start justify-between gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface">Beasiswa Tahfidz</h3>
+                                <span
+                                    class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0"><span
+                                        class="sr-only">Potongan biaya: </span>[DISKON]</span>
+                            </div>
+                            <dl class="grid grid-cols-[auto_1fr] gap-x-gutter-md gap-y-1 font-body text-body-md">
+                                <dt class="text-light-on-surface-variant">Syarat</dt>
+                                <dd class="text-light-on-surface">Syahadah hafalan [ANGKA] juz</dd>
+                                <dt class="text-light-on-surface-variant">Tes</dt>
+                                <dd class="text-light-on-surface">Uji tasmi&#39; &amp; wawancara</dd>
+                                <dt class="text-light-on-surface-variant">Batas</dt>
+                                <dd class="text-light-on-surface tabular-nums">[TANGGAL]</dd>
+                            </dl>
+                            <a href="register.html?jalur=tahfidz" aria-label="Pilih jalur Beasiswa Tahfidz"
+                                class="mt-auto inline-flex items-center justify-center gap-gutter-xs rounded-full border border-light-primary text-light-primary px-gutter-md py-2.5 font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+                                Pilih Jalur
+                                <span class="material-symbols-outlined text-title-md"
+                                    aria-hidden="true">arrow_forward</span>
+                            </a>
+                        </article>
+                        <article
+                            class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+                            <div class="flex items-start justify-between gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface">Beasiswa Santri</h3>
+                                <span
+                                    class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0"><span
+                                        class="sr-only">Potongan biaya: </span>[DISKON]</span>
+                            </div>
+                            <dl class="grid grid-cols-[auto_1fr] gap-x-gutter-md gap-y-1 font-body text-body-md">
+                                <dt class="text-light-on-surface-variant">Syarat</dt>
+                                <dd class="text-light-on-surface">Surat rekomendasi pondok pesantren</dd>
+                                <dt class="text-light-on-surface-variant">Tes</dt>
+                                <dd class="text-light-on-surface">Seleksi berkas &amp; wawancara</dd>
+                                <dt class="text-light-on-surface-variant">Batas</dt>
+                                <dd class="text-light-on-surface tabular-nums">[TANGGAL]</dd>
+                            </dl>
+                            <a href="register.html" aria-label="Pilih jalur Beasiswa Santri"
+                                class="mt-auto inline-flex items-center justify-center gap-gutter-xs rounded-full border border-light-primary text-light-primary px-gutter-md py-2.5 font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+                                Pilih Jalur
+                                <span class="material-symbols-outlined text-title-md"
+                                    aria-hidden="true">arrow_forward</span>
+                            </a>
+                        </article>
+                        <article
+                            class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+                            <div class="flex items-start justify-between gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface">Beasiswa Rapor</h3>
+                                <span
+                                    class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0"><span
+                                        class="sr-only">Potongan biaya: </span>[DISKON]</span>
+                            </div>
+                            <dl class="grid grid-cols-[auto_1fr] gap-x-gutter-md gap-y-1 font-body text-body-md">
+                                <dt class="text-light-on-surface-variant">Syarat</dt>
+                                <dd class="text-light-on-surface">Nilai rapor semester 1–5</dd>
+                                <dt class="text-light-on-surface-variant">Tes</dt>
+                                <dd class="text-light-on-surface">Tanpa tes tulis</dd>
+                                <dt class="text-light-on-surface-variant">Batas</dt>
+                                <dd class="text-light-on-surface tabular-nums">[TANGGAL]</dd>
+                            </dl>
+                            <a href="register.html" aria-label="Pilih jalur Beasiswa Rapor"
+                                class="mt-auto inline-flex items-center justify-center gap-gutter-xs rounded-full border border-light-primary text-light-primary px-gutter-md py-2.5 font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+                                Pilih Jalur
+                                <span class="material-symbols-outlined text-title-md"
+                                    aria-hidden="true">arrow_forward</span>
+                            </a>
+                        </article>
+                        <article
+                            class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+                            <div class="flex items-start justify-between gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface">Beasiswa UTBK</h3>
+                                <span
+                                    class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0"><span
+                                        class="sr-only">Potongan biaya: </span>[DISKON]</span>
+                            </div>
+                            <dl class="grid grid-cols-[auto_1fr] gap-x-gutter-md gap-y-1 font-body text-body-md">
+                                <dt class="text-light-on-surface-variant">Syarat</dt>
+                                <dd class="text-light-on-surface">Sertifikat skor UTBK-SNBT</dd>
+                                <dt class="text-light-on-surface-variant">Tes</dt>
+                                <dd class="text-light-on-surface">Tanpa tes tulis</dd>
+                                <dt class="text-light-on-surface-variant">Batas</dt>
+                                <dd class="text-light-on-surface tabular-nums">[TANGGAL]</dd>
+                            </dl>
+                            <a href="register.html" aria-label="Pilih jalur Beasiswa UTBK"
+                                class="mt-auto inline-flex items-center justify-center gap-gutter-xs rounded-full border border-light-primary text-light-primary px-gutter-md py-2.5 font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+                                Pilih Jalur
+                                <span class="material-symbols-outlined text-title-md"
+                                    aria-hidden="true">arrow_forward</span>
+                            </a>
+                        </article>
+                        <article
+                            class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+                            <div class="flex items-start justify-between gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface">Jalur Reguler</h3>
+                                <span
+                                    class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm shrink-0"><span
+                                        class="sr-only">Potongan biaya: </span>[BIAYA]</span>
+                            </div>
+                            <dl class="grid grid-cols-[auto_1fr] gap-x-gutter-md gap-y-1 font-body text-body-md">
+                                <dt class="text-light-on-surface-variant">Syarat</dt>
+                                <dd class="text-light-on-surface">Lulusan SMA/SMK/MA sederajat</dd>
+                                <dt class="text-light-on-surface-variant">Tes</dt>
+                                <dd class="text-light-on-surface">Tes CBT &amp; wawancara online</dd>
+                                <dt class="text-light-on-surface-variant">Batas</dt>
+                                <dd class="text-light-on-surface tabular-nums">[TANGGAL]</dd>
+                            </dl>
+                            <a href="register.html?jalur=reguler" aria-label="Pilih jalur Jalur Reguler"
+                                class="mt-auto inline-flex items-center justify-center gap-gutter-xs rounded-full border border-light-primary text-light-primary px-gutter-md py-2.5 font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+                                Pilih Jalur
+                                <span class="material-symbols-outlined text-title-md"
+                                    aria-hidden="true">arrow_forward</span>
+                            </a>
+                        </article>
+                        <article
+                            class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+                            <div class="flex items-start justify-between gap-gutter-sm">
+                                <h3 class="font-title text-title-md text-light-on-surface">Jalur Pindahan</h3>
+                                <span
+                                    class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm shrink-0"><span
+                                        class="sr-only">Potongan biaya: </span>[KONVERSI]</span>
+                            </div>
+                            <dl class="grid grid-cols-[auto_1fr] gap-x-gutter-md gap-y-1 font-body text-body-md">
+                                <dt class="text-light-on-surface-variant">Syarat</dt>
+                                <dd class="text-light-on-surface">Transkrip nilai &amp; surat pindah</dd>
+                                <dt class="text-light-on-surface-variant">Tes</dt>
+                                <dd class="text-light-on-surface">Evaluasi SKS &amp; wawancara</dd>
+                                <dt class="text-light-on-surface-variant">Batas</dt>
+                                <dd class="text-light-on-surface tabular-nums">[TANGGAL]</dd>
+                            </dl>
+                            <a href="register.html" aria-label="Pilih jalur Jalur Pindahan"
+                                class="mt-auto inline-flex items-center justify-center gap-gutter-xs rounded-full border border-light-primary text-light-primary px-gutter-md py-2.5 font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+                                Pilih Jalur
+                                <span class="material-symbols-outlined text-title-md"
+                                    aria-hidden="true">arrow_forward</span>
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. Alur Pendaftaran: stepper bergaris penghubung (vertikal di HP, horizontal di desktop) -->
+            <section id="alur" class="px-gutter-md sm:px-gutter-lg py-10 lg:py-section">
+                <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+                    <div class="flex flex-col gap-gutter-xs">
+                        <h2 class="font-headline text-headline-md lg:text-headline-lg text-light-on-surface"
+                            data-design-text-token="headline-lg">Alur Pendaftaran</h2>
+                        <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose"
+                            data-design-text-token="body-lg">
+                            Empat langkah praktis dari rumah hingga resmi menjadi mahasiswa UIM Yogyakarta.
+                        </p>
+                    </div>
+
+                    <ol class="grid grid-cols-1 lg:grid-cols-4 gap-gutter-lg lg:gap-gutter-md">
+                        <li class="relative flex lg:flex-col gap-gutter-md lg:gap-gutter-sm">
+                            <span aria-hidden="true"
+                                class="absolute left-[17px] top-11 bottom-[-16px] w-0.5 bg-light-outline-variant lg:left-[44px] lg:right-[-8px] lg:top-[17px] lg:bottom-auto lg:w-auto lg:h-0.5"></span>
+                            <span
+                                class="relative z-10 shrink-0 w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-lg">1</span>
+                            <div class="flex flex-col gap-gutter-xs pt-1.5 lg:pt-0 lg:pr-gutter-md">
+                                <h3 class="font-title text-title-md text-light-on-surface">Buat akun</h3>
+                                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Daftar
+                                    dengan nomor WhatsApp aktif dan NISN Anda.</p>
+                            </div>
+                        </li>
+                        <li class="relative flex lg:flex-col gap-gutter-md lg:gap-gutter-sm">
+                            <span aria-hidden="true"
+                                class="absolute left-[17px] top-11 bottom-[-16px] w-0.5 bg-light-outline-variant lg:left-[44px] lg:right-[-8px] lg:top-[17px] lg:bottom-auto lg:w-auto lg:h-0.5"></span>
+                            <span
+                                class="relative z-10 shrink-0 w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-lg">2</span>
+                            <div class="flex flex-col gap-gutter-xs pt-1.5 lg:pt-0 lg:pr-gutter-md">
+                                <h3 class="font-title text-title-md text-light-on-surface">Isi formulir &amp; unggah
+                                    berkas</h3>
+                                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Pilih
+                                    program studi, jalur masuk, dan unggah dokumen pendukung.</p>
+                            </div>
+                        </li>
+                        <li class="relative flex lg:flex-col gap-gutter-md lg:gap-gutter-sm">
+                            <span aria-hidden="true"
+                                class="absolute left-[17px] top-11 bottom-[-16px] w-0.5 bg-light-outline-variant lg:left-[44px] lg:right-[-8px] lg:top-[17px] lg:bottom-auto lg:w-auto lg:h-0.5"></span>
+                            <span
+                                class="relative z-10 shrink-0 w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-lg">3</span>
+                            <div class="flex flex-col gap-gutter-xs pt-1.5 lg:pt-0 lg:pr-gutter-md">
+                                <h3 class="font-title text-title-md text-light-on-surface">Tes CBT &amp; wawancara
+                                    online</h3>
+                                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Ikuti
+                                    seleksi secara daring sesuai jadwal pilihan Anda.</p>
+                            </div>
+                        </li>
+                        <li class="relative flex lg:flex-col gap-gutter-md lg:gap-gutter-sm">
+
+                            <span
+                                class="relative z-10 shrink-0 w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-lg">4</span>
+                            <div class="flex flex-col gap-gutter-xs pt-1.5 lg:pt-0 lg:pr-gutter-md">
+                                <h3 class="font-title text-title-md text-light-on-surface">Pengumuman &amp; daftar ulang
+                                </h3>
+                                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Hasil
+                                    seleksi terbit dalam 1 hari kerja dan lanjutkan registrasi NIM.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- 8. Jadwal Gelombang -->
+            <section id="jadwal"
+                class="bg-light-surface-container-low border-y border-light-outline-variant px-gutter-md sm:px-gutter-lg py-10 lg:py-section">
+                <div class="max-w-6xl mx-auto flex flex-col gap-gutter-lg">
+                    <h2 class="font-headline text-headline-md lg:text-headline-lg text-light-on-surface"
+                        data-design-text-token="headline-lg">Jadwal Gelombang</h2>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-md lg:gap-gutter-lg items-stretch">
+                        <!-- Gelombang 1: Closed -->
+                        <div
+                            class="rounded-md bg-light-surface-container border border-light-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-sm">
+                            <div class="flex flex-col gap-1">
+                                <span class="font-title text-title-lg text-light-on-surface-variant"
+                                    data-design-text-token="title-lg">Gelombang 1</span>
+                                <span class="font-body text-body-md text-light-on-surface-variant"
+                                    data-design-text-token="body-md">[TANGGAL MULAI] – [TANGGAL TUTUP]</span>
+                            </div>
+                            <span
+                                class="px-3 py-1 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm shrink-0"
+                                data-design-text-token="label-sm">Ditutup</span>
+                        </div>
+
+                        <!-- Gelombang 2: Active -->
+                        <div
+                            class="rounded-md bg-light-surface-container-lowest border-2 border-light-primary p-gutter-lg flex items-center justify-between gap-gutter-sm">
+                            <div class="flex flex-col gap-1">
+                                <span class="font-title text-title-lg text-light-primary"
+                                    data-design-text-token="title-lg">Gelombang 2</span>
+                                <span class="font-body text-body-md text-light-on-surface"
+                                    data-design-text-token="body-md">[TANGGAL MULAI] – [TANGGAL TUTUP]</span>
+                            </div>
+                            <span
+                                class="px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0"
+                                data-design-text-token="label-sm">Dibuka</span>
+                        </div>
+
+                        <!-- Gelombang 3: Upcoming -->
+                        <div
+                            class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-sm">
+                            <div class="flex flex-col gap-1">
+                                <span class="font-title text-title-lg text-light-on-surface"
+                                    data-design-text-token="title-lg">Gelombang 3</span>
+                                <span class="font-body text-body-md text-light-on-surface-variant"
+                                    data-design-text-token="body-md">[TANGGAL MULAI] – [TANGGAL TUTUP]</span>
+                            </div>
+                            <span
+                                class="px-3 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0"
+                                data-design-text-token="label-sm">Segera</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 9. Untuk Orang Tua: alasan tanpa kotak + kutipan testimoni besar -->
+            <section id="orang-tua" class="px-gutter-md sm:px-gutter-lg py-10 lg:py-section">
+                <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+                    <div class="flex flex-col gap-gutter-xs">
+                        <h2 class="font-headline text-headline-md lg:text-headline-lg text-light-on-surface"
+                            data-design-text-token="headline-lg">Untuk Orang Tua</h2>
+                        <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose"
+                            data-design-text-token="body-lg">
+                            Alasan keluarga mempercayakan pendidikan putra-putrinya di UIM Yogyakarta.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg lg:gap-gutter-xl">
+                        <div class="flex md:flex-col gap-gutter-md">
+                            <span
+                                class="shrink-0 w-12 h-12 rounded-full bg-light-surface-container text-light-primary flex items-center justify-center">
+                                <span class="material-symbols-outlined text-headline-sm"
+                                    aria-hidden="true">mosque</span>
+                            </span>
+                            <div class="flex flex-col gap-gutter-xs">
+                                <h3 class="font-title text-title-lg text-light-on-surface">Lingkungan Kampus Islami</h3>
+                                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Pembinaan
+                                    karakter rahmatan lil &#39;alamin serta dukungan mitra asrama dan pondok pesantren.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex md:flex-col gap-gutter-md">
+                            <span
+                                class="shrink-0 w-12 h-12 rounded-full bg-light-surface-container text-light-primary flex items-center justify-center">
+                                <span class="material-symbols-outlined text-headline-sm"
+                                    aria-hidden="true">payments</span>
+                            </span>
+                            <div class="flex flex-col gap-gutter-xs">
+                                <h3 class="font-title text-title-lg text-light-on-surface">Biaya Kuliah Transparan</h3>
+                                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Skema
+                                    cicilan terukur tanpa biaya tersembunyi serta beragam pilihan beasiswa prestasi.</p>
+                            </div>
+                        </div>
+                        <div class="flex md:flex-col gap-gutter-md">
+                            <span
+                                class="shrink-0 w-12 h-12 rounded-full bg-light-surface-container text-light-primary flex items-center justify-center">
+                                <span class="material-symbols-outlined text-headline-sm"
+                                    aria-hidden="true">verified</span>
+                            </span>
+                            <div class="flex flex-col gap-gutter-xs">
+                                <h3 class="font-title text-title-lg text-light-on-surface">Terakreditasi Resmi</h3>
+                                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Seluruh
+                                    program studi terdaftar di PDDikti dan terakreditasi oleh BAN-PT maupun LAM.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <figure
+                        class="relative mt-gutter-sm border-l-4 border-light-primary pl-gutter-lg md:pl-gutter-xl py-gutter-xs flex flex-col gap-gutter-lg">
+                        <span
+                            class="material-symbols-outlined absolute -top-4 right-0 text-[72px] text-light-primary/10 pointer-events-none"
+                            aria-hidden="true">format_quote</span>
+                        <blockquote
+                            class="font-title text-title-lg md:text-[22px] md:leading-[34px] font-medium text-light-on-surface text-pretty max-w-3xl">
+                            &#34;Proses pendaftarannya sangat jelas dan panitia responsif membantu lewat WhatsApp. Kami
+                            sebagai orang tua merasa tenang melihat lingkungan belajar yang terjaga.&#34;
+                        </blockquote>
+                        <figcaption class="flex items-center gap-gutter-md">
+                            <span
+                                class="w-14 h-14 rounded-full border border-dashed border-light-outline bg-light-surface-container-lowest flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-light-on-surface-variant text-title-lg"
+                                    aria-hidden="true">person</span>
+                            </span>
+                            <span class="flex flex-col">
+                                <span class="font-title text-title-md text-light-on-surface">[NAMA ORANG TUA /
+                                    MAHASISWA]</span>
+                                <span class="font-body text-body-sm text-light-on-surface-variant">[FOTO TESTIMONI] •
+                                    Wali Mahasiswa [PRODI]</span>
+                            </span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <!-- 10. FAQ Accordion (2-Column Grid) -->
+            <section id="faq"
+                class="bg-light-surface-container-low border-t border-light-outline-variant px-gutter-md sm:px-gutter-lg py-10 lg:py-section">
+                <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+                    <h2 class="font-headline text-headline-md lg:text-headline-lg text-light-on-surface"
+                        data-design-text-token="headline-lg">Pertanyaan yang Sering Diajukan</h2>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-start">
+                        <details
+                            class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md group">
+                            <summary
+                                class="flex items-center justify-between gap-2 cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                                <span data-design-text-token="title-md">Berapa rincian biaya kuliah per semester?</span>
+                                <span
+                                    class="material-symbols-outlined text-light-primary transition-transform group-open:rotate-180 shrink-0"
+                                    aria-hidden="true">expand_more</span>
+                            </summary>
+                            <p class="mt-gutter-sm font-body text-body-md text-light-on-surface-variant"
+                                data-design-text-token="body-md">
+                                Biaya kuliah mulai dari Rp[X] per semester tergantung program studi yang dipilih, dan
+                                dapat diringankan melalui jalur beasiswa.
+                            </p>
+                        </details>
+
+                        <details
+                            class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md group">
+                            <summary
+                                class="flex items-center justify-between gap-2 cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                                <span data-design-text-token="title-md">Apakah biaya pendidikan bisa dicicil?</span>
+                                <span
+                                    class="material-symbols-outlined text-light-primary transition-transform group-open:rotate-180 shrink-0"
+                                    aria-hidden="true">expand_more</span>
+                            </summary>
+                            <p class="mt-gutter-sm font-body text-body-md text-light-on-surface-variant"
+                                data-design-text-token="body-md">
+                                Ya, pembayaran dapat diangsur hingga [ANGKA] kali dalam satu semester sesuai ketentuan
+                                bagian keuangan kampus.
+                            </p>
+                        </details>
+
+                        <details
+                            class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md group">
+                            <summary
+                                class="flex items-center justify-between gap-2 cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                                <span data-design-text-token="title-md">Apa saja syarat dokumen pendaftaran?</span>
+                                <span
+                                    class="material-symbols-outlined text-light-primary transition-transform group-open:rotate-180 shrink-0"
+                                    aria-hidden="true">expand_more</span>
+                            </summary>
+                            <p class="mt-gutter-sm font-body text-body-md text-light-on-surface-variant"
+                                data-design-text-token="body-md">
+                                Siapkan scan/foto KTP atau Kartu Keluarga, NISN, rapor SMA/SMK/MA atau ijazah, serta
+                                dokumen khusus jalur beasiswa jika mendaftar beasiswa.
+                            </p>
+                        </details>
+
+                        <details
+                            class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md group">
+                            <summary
+                                class="flex items-center justify-between gap-2 cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                                <span data-design-text-token="title-md">Bagaimana teknis tes CBT dan wawancara
+                                    online?</span>
+                                <span
+                                    class="material-symbols-outlined text-light-primary transition-transform group-open:rotate-180 shrink-0"
+                                    aria-hidden="true">expand_more</span>
+                            </summary>
+                            <p class="mt-gutter-sm font-body text-body-md text-light-on-surface-variant"
+                                data-design-text-token="body-md">
+                                Seleksi dapat diikuti langsung dari ponsel atau laptop di rumah melalui tautan resmi
+                                yang dikirimkan setelah berkas terverifikasi.
+                            </p>
+                        </details>
+
+                        <details
+                            class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md group">
+                            <summary
+                                class="flex items-center justify-between gap-2 cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                                <span data-design-text-token="title-md">Apakah tersedia asrama atau pesantren
+                                    mahasiswa?</span>
+                                <span
+                                    class="material-symbols-outlined text-light-primary transition-transform group-open:rotate-180 shrink-0"
+                                    aria-hidden="true">expand_more</span>
+                            </summary>
+                            <p class="mt-gutter-sm font-body text-body-md text-light-on-surface-variant"
+                                data-design-text-token="body-md">
+                                Ya, UIM Yogyakarta bermitra dengan asrama dan pondok pesantren di sekitar kampus bagi
+                                mahasiswa luar daerah maupun penerima beasiswa.
+                            </p>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 11. Final CTA Band (Teal Background) -->
+            <section id="daftar"
+                class="on-dark relative overflow-hidden bg-light-primary text-light-on-primary px-gutter-md sm:px-gutter-lg py-10 lg:py-section text-center">
+                <svg class="absolute inset-0 w-full h-full opacity-10 pointer-events-none text-white" aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <pattern id="islamic-geo-cta" width="72" height="72" patternUnits="userSpaceOnUse">
+                            <path d="M36 4 L45 27 L68 36 L45 45 L36 68 L27 45 L4 36 L27 27 Z" fill="none"
+                                stroke="currentColor" stroke-width="1"></path>
+                            <rect x="18" y="18" width="36" height="36" fill="none" stroke="currentColor"
+                                stroke-width="0.75" transform="rotate(45 36 36)"></rect>
+                            <circle cx="36" cy="36" r="7" fill="none" stroke="currentColor" stroke-width="0.75">
+                            </circle>
+                        </pattern>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#islamic-geo-cta)"></rect>
+                </svg>
+                <div class="relative z-10 max-w-6xl mx-auto flex flex-col items-center gap-gutter-md">
+                    <h2 class="font-headline text-headline-md lg:text-headline-lg" data-design-text-token="headline-lg">
+                        Siap bergabung?</h2>
+                    <p class="font-body text-body-lg text-light-on-primary-container max-w-prose"
+                        data-design-text-token="body-lg">
+                        Amankan kursi Anda di Gelombang 2 sebelum pendaftaran ditutup pada [TANGGAL].
+                    </p>
+                    <a href="register.html" data-component-id="button-secondary-pill" data-component-type="button"
+                        data-component-variant="secondary"
+                        class="inline-flex items-center justify-center gap-gutter-xs px-gutter-xl py-3.5 rounded-full bg-light-secondary-container text-light-on-secondary-container hover:bg-brand-mustard transition-colors duration-state-change">
+                        <span data-design-text-token="label-lg" class="font-label text-label-lg">Daftar Sekarang</span>
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                    </a>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- 12. Footer (dimuat dari assets/layout.js) -->
+        <pmb-footer mode="landing"></pmb-footer>
+
+        <!-- Tombol WhatsApp melayang: lingkaran di HP, pil berlabel mulai sm.
+             Hijau WhatsApp + teks hijau tua agar kontras memenuhi WCAG.
+             Ikon bisa diganti aset resmi dari brand resources WhatsApp. -->
+        <a href="https://wa.me/62XXXXXXXXXX" target="_blank" rel="noopener" aria-label="Tanya admisi lewat WhatsApp"
+            class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 inline-flex items-center justify-center gap-gutter-xs w-14 h-14 sm:w-auto sm:h-auto sm:px-gutter-lg sm:py-3 rounded-full bg-[#25D366] text-[#052E16] shadow-lg hover:bg-[#1FBF5B] transition-colors duration-state-change">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            <span class="hidden sm:inline font-label text-label-md">Tanya Admisi</span>
+        </a>
+
+    </div>
+
+
+    <script>
+        // Slider hero: ganti tiap 6 detik; berhenti saat hover/fokus, saat tab tidak aktif,
+        // saat tombol jeda ditekan, atau bila pengguna memilih "kurangi animasi".
+        (function () {
+            var root = document.getElementById('hero-slider');
+            if (!root) return;
+            var slides = [].slice.call(root.querySelectorAll('[data-slide]'));
+            var dots = [].slice.call(root.querySelectorAll('[data-dot]'));
+            var toggle = root.querySelector('[data-toggle]');
+            var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var current = 0, timer = null, userPaused = reduce, holding = false;
+
+            function show(n) {
+                current = (n + slides.length) % slides.length;
+                slides.forEach(function (el, k) {
+                    var on = k === current;
+                    el.classList.toggle('opacity-100', on);
+                    el.classList.toggle('opacity-0', !on);
+                    if (on) el.removeAttribute('aria-hidden'); else el.setAttribute('aria-hidden', 'true');
+                });
+                dots.forEach(function (d, k) {
+                    var on = k === current, dot = d.querySelector('span');
+                    d.setAttribute('aria-current', on ? 'true' : 'false');
+                    dot.classList.toggle('w-6', on); dot.classList.toggle('bg-white', on);
+                    dot.classList.toggle('w-2', !on); dot.classList.toggle('bg-white/50', !on);
+                });
+            }
+            function stop() { if (timer) { clearTimeout(timer); timer = null; } }
+            function schedule() {
+                stop();
+                if (!userPaused && !holding && !document.hidden) {
+                    timer = setTimeout(function () { show(current + 1); schedule(); }, 6000);
+                }
+            }
+            function syncToggle() {
+                toggle.setAttribute('aria-label', userPaused ? 'Putar slideshow' : 'Jeda slideshow');
+                toggle.querySelector('span').textContent = userPaused ? 'play_arrow' : 'pause';
+            }
+
+            dots.forEach(function (d, k) { d.addEventListener('click', function () { show(k); schedule(); }); });
+            toggle.addEventListener('click', function () { userPaused = !userPaused; syncToggle(); schedule(); });
+            root.addEventListener('mouseenter', function () { holding = true; stop(); });
+            root.addEventListener('mouseleave', function () { holding = false; schedule(); });
+            root.addEventListener('focusin', function () { holding = true; stop(); });
+            root.addEventListener('focusout', function () { holding = false; schedule(); });
+            document.addEventListener('visibilitychange', schedule);
+
+            syncToggle(); show(0); schedule();
+        })();
+    </script>
+</body>
+
+</html>
