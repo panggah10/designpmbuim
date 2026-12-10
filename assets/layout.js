@@ -2,7 +2,7 @@
 (function () {
     'use strict';
 
-    var WA_URL = 'https://wa.me/62XXXXXXXXXX';
+    var WA_URL = 'https://wa.me/6285173298929';
 
     function islamicPatternSvg(id) {
         return (
@@ -237,7 +237,7 @@
                 '<h3 class="font-headline text-title-md text-white">Universitas Islam Mulia Yogyakarta</h3>' +
                 '</div>' +
                 '<p class="font-body text-body-md text-white/75">Jl. Wates Km 7, Bantul, Daerah Istimewa Yogyakarta</p>' +
-                '<a href="' + prefix + '#peta" class="inline-flex items-center gap-1 font-label text-label-md text-light-secondary-container hover:text-brand-mustard underline underline-offset-4 self-start">' +
+                '<a href="https://maps.app.goo.gl/5EgDNUsGJ2Z4ZF7B7" target="_blank" class="inline-flex items-center gap-1 font-label text-label-md text-light-secondary-container hover:text-brand-mustard underline underline-offset-4 self-start">' +
                 '<span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>' +
                 '<span>Buka di Google Maps</span>' +
                 '</a>' +
@@ -245,8 +245,8 @@
 
                 '<div class="flex flex-col gap-gutter-xs">' +
                 '<span class="font-label text-label-md text-light-secondary-container uppercase tracking-wide">Kontak Admisi</span>' +
-                '<a href="' + WA_URL + '" target="_blank" rel="noopener" class="font-body text-body-md text-white/80 hover:text-white hover:underline underline-offset-4 self-start">WhatsApp: [NO. WHATSAPP]</a>' +
-                '<a href="mailto:[EMAIL-ADMISI]" class="font-body text-body-md text-white/80 hover:text-white hover:underline underline-offset-4 self-start">Email: [EMAIL ADMISI]</a>' +
+                '<a href="' + WA_URL + '" target="_blank" rel="noopener" class="font-body text-body-md text-white/80 hover:text-white hover:underline underline-offset-4 self-start">WhatsApp: 0851-7329-8929</a>' +
+                '<a href="mailto: admisi@uim-yogya.ac.id" class="font-body text-body-md text-white/80 hover:text-white hover:underline underline-offset-4 self-start">Email: admisi@uim-yogya.ac.id</a>' +
                 '</div>' +
 
                 '<div class="flex flex-col gap-gutter-xs">' +
@@ -260,13 +260,13 @@
                 '<div class="flex flex-col gap-gutter-sm">' +
                 '<span class="font-label text-label-md text-light-secondary-container uppercase tracking-wide">Ikuti Kami</span>' +
                 '<div class="flex items-center gap-gutter-md">' +
-                '<a href="' + prefix + '#instagram" aria-label="Instagram UIM Yogyakarta" class="text-white/85 hover:text-light-secondary-container transition-colors">' +
+                '<a href="https://www.instagram.com/uim_yogya/" target="_blank" aria-label="Instagram UIM Yogyakarta" class="text-white/85 hover:text-light-secondary-container transition-colors">' +
                 '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>' +
                 '</a>' +
-                '<a href="' + prefix + '#tiktok" aria-label="TikTok UIM Yogyakarta" class="text-white/85 hover:text-light-secondary-container transition-colors">' +
+                '<a href="https://www.tiktok.com/@uim_yogya" target="_blank" aria-label="TikTok UIM Yogyakarta" class="text-white/85 hover:text-light-secondary-container transition-colors">' +
                 '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>' +
                 '</a>' +
-                '<a href="' + prefix + '#youtube" aria-label="YouTube UIM Yogyakarta" class="text-white/85 hover:text-light-secondary-container transition-colors">' +
+                '<a href="https://www.youtube.com/@uimyogya" target="_blank" aria-label="YouTube UIM Yogyakarta" class="text-white/85 hover:text-light-secondary-container transition-colors">' +
                 '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"></rect><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"></polygon></svg>' +
                 '</a>' +
                 '</div>' +
