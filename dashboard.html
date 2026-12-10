@@ -113,6 +113,50 @@
                                         class="font-headline text-headline-sm sm:text-headline-md text-balance"></h2>
                                     <p data-status-desc class="mt-1.5 font-body text-body-lg opacity-90 text-pretty">
                                     </p>
+
+                                    <!-- Countdown Registrasi Ulang (utama saat status diterima) -->
+                                    <div id="countdown-utama" hidden
+                                        class="on-dark mt-gutter-lg rounded-md bg-[#00363A] text-white border border-light-secondary-container/50 p-gutter-md">
+                                        <div class="flex flex-wrap items-center justify-between gap-gutter-xs mb-3">
+                                            <span
+                                                class="inline-flex items-center gap-1.5 font-label text-label-md text-light-secondary-container">
+                                                <span class="material-symbols-outlined text-title-md"
+                                                    aria-hidden="true">timer</span>
+                                                Sisa Waktu Registrasi Ulang
+                                            </span>
+                                            <span data-countdown-badge
+                                                class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-dark-on-secondary font-label text-label-sm">Aktif</span>
+                                        </div>
+                                        <div role="timer" aria-live="off"
+                                            aria-label="Hitung mundur batas registrasi ulang"
+                                            class="grid grid-cols-4 gap-gutter-sm text-center">
+                                            <div class="rounded-md bg-white/10 border border-white/15 px-2 py-2.5">
+                                                <span data-cd="days"
+                                                    class="block font-headline text-headline-sm sm:text-headline-md text-light-secondary-container tabular-nums">00</span>
+                                                <span class="block font-body text-body-sm text-white/80">Hari</span>
+                                            </div>
+                                            <div class="rounded-md bg-white/10 border border-white/15 px-2 py-2.5">
+                                                <span data-cd="hours"
+                                                    class="block font-headline text-headline-sm sm:text-headline-md text-light-secondary-container tabular-nums">00</span>
+                                                <span class="block font-body text-body-sm text-white/80">Jam</span>
+                                            </div>
+                                            <div class="rounded-md bg-white/10 border border-white/15 px-2 py-2.5">
+                                                <span data-cd="minutes"
+                                                    class="block font-headline text-headline-sm sm:text-headline-md text-light-secondary-container tabular-nums">00</span>
+                                                <span class="block font-body text-body-sm text-white/80">Menit</span>
+                                            </div>
+                                            <div class="rounded-md bg-white/10 border border-white/15 px-2 py-2.5">
+                                                <span data-cd="seconds"
+                                                    class="block font-headline text-headline-sm sm:text-headline-md text-light-secondary-container tabular-nums">00</span>
+                                                <span class="block font-body text-body-sm text-white/80">Detik</span>
+                                            </div>
+                                        </div>
+                                        <p class="mt-2.5 font-body text-body-sm text-light-on-primary-container">
+                                            Batas akhir: <strong class="font-label text-white"
+                                                data-countdown-deadline></strong>
+                                        </p>
+                                    </div>
+
                                     <div data-status-actions
                                         class="mt-gutter-lg flex flex-col sm:flex-row flex-wrap gap-gutter-sm empty:hidden">
                                     </div>
@@ -128,7 +172,8 @@
                                 <span
                                     class="w-8 h-8 rounded-md bg-light-surface-container text-light-primary inline-flex items-center justify-center shrink-0"><span
                                         class="material-symbols-outlined text-title-md"
-                                        aria-hidden="true">route</span></span>Tahapan seleksi</h2>
+                                        aria-hidden="true">route</span></span>Tahapan seleksi
+                            </h2>
                             <ol id="tahapan" class="flex flex-col"></ol>
                         </section>
 
@@ -140,7 +185,8 @@
                                 <span
                                     class="w-8 h-8 rounded-md bg-light-surface-container text-light-primary inline-flex items-center justify-center shrink-0"><span
                                         class="material-symbols-outlined text-title-md"
-                                        aria-hidden="true">folder_open</span></span>Dokumen pendaftaran</h2>
+                                        aria-hidden="true">folder_open</span></span>Dokumen pendaftaran
+                            </h2>
                             <ul id="dokumen" class="divide-y divide-light-outline-variant -my-2"></ul><input type="file"
                                 id="reupload" accept="application/pdf" class="sr-only"
                                 aria-label="Unggah ulang KTP/KK (PDF, maks. 5 MB)">
@@ -148,6 +194,56 @@
                     </div>
 
                     <div class="flex flex-col gap-gutter-lg">
+                        <!-- Countdown Registrasi Ulang (sidebar referensi) -->
+                        <section id="countdown-sidebar"
+                            class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant border-t-4 border-t-brand-mustard p-gutter-md sm:p-gutter-lg shadow-sm"
+                            aria-labelledby="judul-countdown-sidebar">
+                            <div class="flex items-center justify-between gap-gutter-sm mb-gutter-sm">
+                                <h2 id="judul-countdown-sidebar"
+                                    class="flex items-center gap-gutter-sm font-title text-title-lg text-light-on-surface">
+                                    <span
+                                        class="w-8 h-8 rounded-md bg-light-secondary-container text-dark-on-secondary inline-flex items-center justify-center shrink-0"><span
+                                            class="material-symbols-outlined text-title-md"
+                                            aria-hidden="true">timer</span></span>Registrasi Ulang
+                                </h2>
+                                <span data-countdown-badge
+                                    class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm shrink-0">Aktif</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant mb-gutter-md">
+                                Batas akhir Gelombang 2: <strong class="font-label text-light-on-surface"
+                                    data-countdown-deadline></strong>
+                            </p>
+                            <div role="timer" aria-live="off" aria-label="Hitung mundur registrasi ulang Gelombang 2"
+                                class="grid grid-cols-4 gap-gutter-xs text-center">
+                                <div
+                                    class="rounded-md bg-light-surface-container-low border border-light-outline-variant px-1.5 py-2">
+                                    <span data-cd="days"
+                                        class="block font-headline text-title-lg text-light-primary tabular-nums">00</span>
+                                    <span class="block font-body text-body-sm text-light-on-surface-variant">Hari</span>
+                                </div>
+                                <div
+                                    class="rounded-md bg-light-surface-container-low border border-light-outline-variant px-1.5 py-2">
+                                    <span data-cd="hours"
+                                        class="block font-headline text-title-lg text-light-primary tabular-nums">00</span>
+                                    <span class="block font-body text-body-sm text-light-on-surface-variant">Jam</span>
+                                </div>
+                                <div
+                                    class="rounded-md bg-light-surface-container-low border border-light-outline-variant px-1.5 py-2">
+                                    <span data-cd="minutes"
+                                        class="block font-headline text-title-lg text-light-primary tabular-nums">00</span>
+                                    <span
+                                        class="block font-body text-body-sm text-light-on-surface-variant">Menit</span>
+                                </div>
+                                <div
+                                    class="rounded-md bg-light-surface-container-low border border-light-outline-variant px-1.5 py-2">
+                                    <span data-cd="seconds"
+                                        class="block font-headline text-title-lg text-light-primary tabular-nums">00</span>
+                                    <span
+                                        class="block font-body text-body-sm text-light-on-surface-variant">Detik</span>
+                                </div>
+                            </div>
+                        </section>
+
                         <section
                             class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md sm:p-gutter-lg shadow-sm">
                             <h2
@@ -155,7 +251,8 @@
                                 <span
                                     class="w-8 h-8 rounded-md bg-light-surface-container text-light-primary inline-flex items-center justify-center shrink-0"><span
                                         class="material-symbols-outlined text-title-md"
-                                        aria-hidden="true">assignment</span></span>Ringkasan pendaftaran</h2>
+                                        aria-hidden="true">assignment</span></span>Ringkasan pendaftaran
+                            </h2>
                             <dl class="grid grid-cols-[auto_1fr] gap-x-gutter-md gap-y-2.5 font-body text-body-md"
                                 data-dl="ringkasan"></dl>
                         </section>
@@ -166,7 +263,8 @@
                                 <span
                                     class="w-8 h-8 rounded-md bg-light-surface-container text-light-primary inline-flex items-center justify-center shrink-0"><span
                                         class="material-symbols-outlined text-title-md"
-                                        aria-hidden="true">badge</span></span>Data diri</h2>
+                                        aria-hidden="true">badge</span></span>Data diri
+                            </h2>
                             <dl class="grid grid-cols-[auto_1fr] gap-x-gutter-md gap-y-2.5 font-body text-body-md"
                                 data-dl="data"></dl>
                             <p class="mt-gutter-md font-body text-body-sm text-light-on-surface-variant">Ada data yang
@@ -179,7 +277,8 @@
                                 <span
                                     class="w-8 h-8 rounded-md bg-light-secondary-container text-dark-on-secondary inline-flex items-center justify-center shrink-0"><span
                                         class="material-symbols-outlined text-title-md"
-                                        aria-hidden="true">campaign</span></span>Pengumuman</h2>
+                                        aria-hidden="true">campaign</span></span>Pengumuman
+                            </h2>
                             <ul class="flex flex-col gap-gutter-md">
                                 <li class="flex gap-gutter-sm"><span
                                         class="mt-1.5 w-2 h-2 shrink-0 rounded-full bg-light-primary"
@@ -212,7 +311,7 @@
                             <h2 class="font-title text-title-lg text-white">Butuh bantuan?</h2>
                             <p class="mt-1 font-body text-body-md text-light-on-primary-container">Admisi siap membantu
                                 Senin–Jumat, 08.00–16.00 WIB.</p>
-                            <a href="https://wa.me/62XXXXXXXXXX" target="_blank" rel="noopener"
+                            <a href="https://wa.me/6285173298929" target="_blank" rel="noopener"
                                 class="mt-gutter-md inline-flex items-center justify-center gap-gutter-xs w-full px-gutter-lg py-3 rounded-full bg-[#25D366] text-[#052E16] font-label text-label-lg hover:bg-[#1FBF5B] transition-colors">
                                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>Chat
                                 admisi di WhatsApp
@@ -298,6 +397,18 @@
 
             var tglTes = data.tanggalTes ? fmtLong.format(parseIso(data.tanggalTes)) : '[TANGGAL]';
             var tglKirim = fmtShort.format(new Date(data.dikirim));
+            // PROTOTIPE: batas registrasi ulang default 7 hari ke depan pukul 23:59:59 waktu lokal.
+            // Saat implementasi, gunakan ISO timestamp dari server melalui data.batasDaftarUlang.
+            var deadlineDate = data.batasDaftarUlang ? new Date(data.batasDaftarUlang) : (function () {
+                var d = new Date();
+                d.setDate(d.getDate() + 7);
+                d.setHours(23, 59, 59, 0);
+                return d;
+            })();
+            var tglBatasDaftarUlang = fmtLong.format(deadlineDate) + ', ' +
+                String(deadlineDate.getHours()).padStart(2, '0') + '.' +
+                String(deadlineDate.getMinutes()).padStart(2, '0') + ' WIB';
+            var tglBatasSingkat = fmtShort.format(deadlineDate);
             function maskNik(n) { return n && n.length >= 8 ? n.slice(0, 4) + '••••••••' + n.slice(-4) : '—'; }
             function maskWa(w) { return w && w.length > 7 ? w.slice(0, 6) + '••••' + w.slice(-4) : (w || '—'); }
             var namaDepan = (data.nama || 'Calon Mahasiswa').split(' ')[0];
@@ -347,7 +458,7 @@
                 },
                 diterima: {
                     step: 4, tone: 'success', icon: 'celebration', title: 'Selamat, Anda diterima di ' + data.prodi + '!',
-                    desc: 'Lakukan daftar ulang paling lambat [TANGGAL] untuk mengamankan kursi Anda.',
+                    desc: 'Lakukan daftar ulang paling lambat ' + tglBatasSingkat + ' untuk mengamankan kursi Anda.',
                     actions: [{ label: 'Mulai Daftar Ulang', icon: 'arrow_forward', act: 'daftarulang', primary: true }, { label: 'Unduh Surat Penerimaan', icon: 'download', act: 'print' }]
                 }
             };
@@ -357,9 +468,46 @@
                     st.attention ? 'Perlu perbaikan berkas' : (st.step > 1 ? 'Berkas lolos verifikasi' : 'Maksimal 1×24 jam kerja'),
                     tglTes + ', 09.00–15.00 WIB',
                     st.step > 3 ? 'Dinyatakan diterima' : '1 hari kerja setelah tes',
-                    'Batas [TANGGAL]'
+                    'Batas ' + tglBatasSingkat
                 ][i];
             };
+
+            /* ---------- Countdown Registrasi Ulang ---------- */
+            $$('[data-countdown-deadline]').forEach(function (el) { el.textContent = tglBatasDaftarUlang; });
+            function updateCountdown() {
+                var diff = deadlineDate.getTime() - Date.now();
+                var expired = diff <= 0;
+                var totalSec = expired ? 0 : Math.floor(diff / 1000);
+                var days = Math.floor(totalSec / 86400);
+                var hours = Math.floor((totalSec % 86400) / 3600);
+                var minutes = Math.floor((totalSec % 3600) / 60);
+                var seconds = totalSec % 60;
+                var parts = {
+                    days: String(days).padStart(2, '0'),
+                    hours: String(hours).padStart(2, '0'),
+                    minutes: String(minutes).padStart(2, '0'),
+                    seconds: String(seconds).padStart(2, '0')
+                };
+                Object.keys(parts).forEach(function (k) {
+                    $$('[data-cd="' + k + '"]').forEach(function (el) { el.textContent = parts[k]; });
+                });
+                var urgent = !expired && totalSec <= 48 * 3600;
+                var badgeText = expired ? 'Waktu Habis' : (urgent ? 'Segera Berakhir' : 'Aktif');
+                $$('[data-countdown-badge]').forEach(function (el) {
+                    el.textContent = badgeText;
+                    if (el.closest('#countdown-utama')) {
+                        el.className = 'px-2.5 py-0.5 rounded-full font-label text-label-sm ' + (expired ? 'bg-light-error-container text-light-on-error-container' : 'bg-light-secondary-container text-dark-on-secondary');
+                    } else {
+                        el.className = 'px-2.5 py-0.5 rounded-full font-label text-label-sm shrink-0 ' + (expired ? 'bg-light-error-container text-light-on-error-container' : (urgent ? 'bg-warning-container text-on-warning-container' : 'bg-light-surface-container text-light-primary'));
+                    }
+                });
+                return expired;
+            }
+            if (!updateCountdown()) {
+                var cdTimer = setInterval(function () {
+                    if (updateCountdown()) clearInterval(cdTimer);
+                }, 1000);
+            }
 
             function renderStatus(key) {
                 var st = STATES[key], tone = TONE[st.tone], cardEl = $('#status-card');
@@ -374,6 +522,8 @@
                 $('[data-banner-bar]').style.width = ((st.step + 1) / STEPS.length * 100) + '%';
                 $('[data-status-title]').textContent = st.title;
                 $('[data-status-desc]').textContent = st.desc;
+                $('#countdown-utama').hidden = key !== 'diterima';
+                $('#countdown-sidebar').hidden = key === 'diterima';
                 var acts = $('[data-status-actions]'); acts.innerHTML = '';
                 st.actions.forEach(function (a) {
                     var b = document.createElement('button'); b.type = 'button';
